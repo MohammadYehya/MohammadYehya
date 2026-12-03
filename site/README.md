@@ -7,12 +7,10 @@ Everything [my portfolio](https://mohammadyehya.github.io) shows comes from here
 | `profile.json` | Intro, availability, email and links |
 | `projects.json` | All projects |
 | `experience.json` | Jobs, education, awards and certifications |
-| `skills.json` | Skills by group. `core` is shown big, `more` is the rest |
+| `skills.json` | Skills by group. `core` is the big line, `more` is the small one |
+| `media/` | Pictures and videos the other files mention by name |
 
-Projects with `"featured": true` go on the homepage, in file order. Add a short `figure` (like `98.7%`) and a `caption` that carries on from it to make one huge. Two extras for the dots:
-
-- `before`: what they spell first, like `40 hours` before `8 hours`
-- `effect`: `write` spells it left to right, `detect` drops a few and boxes the gaps, `traffic` drives them in along lanes
+**Projects** show in file order. The ones with `"featured": true` come first and can have `media` (a picture, or a video with a `poster`) or `compare` (numbers drawn as lines). The rest are a list.
 
 The CV comes from the `latest` release, so pushing a change to `main.tex` is enough.
 

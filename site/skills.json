@@ -1,37 +1,32 @@
 [
   {
     "group": "AI and machine learning",
-    "core": ["LangGraph", "PyTorch", "TensorFlow", "MCP", "Fine-tuning", "RAG"],
-    "more": ["LangChain", "LangSmith", "Langflow", "CrewAI", "n8n", "Ollama", "LoRA and QLoRA", "Transformers", "OpenCV", "Keras", "Scikit-learn", "JuMP", "NumPy", "Pandas", "SciPy", "Matplotlib", "Seaborn", "Power BI", "CUDA", "Qiskit"]
+    "core": ["LangGraph", "PyTorch", "TensorFlow", "MCP", "Fine-tuning"],
+    "more": ["RAG", "LangChain", "CrewAI", "LoRA and QLoRA", "Transformers", "Keras"]
   },
   {
-    "group": "Evaluation and MLOps",
-    "core": ["RAGAS", "DeepEval", "MLflow", "Weights & Biases"],
-    "more": ["FAISS", "ChromaDB", "Pinecone"]
+    "group": "Data and evaluation",
+    "core": ["RAGAS", "DeepEval", "Scikit-learn", "Pandas"],
+    "more": ["MLflow", "Weights & Biases", "FAISS", "ChromaDB", "Pinecone", "NumPy"]
   },
   {
     "group": "Languages",
-    "core": ["Python", "TypeScript", "C++", "Rust", "SQL"],
-    "more": ["Julia", "JavaScript", "Java", "C", "C#", "Bash", "x86 assembly", "Power Fx", "LaTeX"]
+    "core": ["Python", "TypeScript", "C++", "Java", "C#"],
+    "more": ["Rust", "SQL", "Julia", "JavaScript", "C", "Bash"]
   },
   {
     "group": "Backend and data",
-    "core": ["FastAPI", "Spring Boot", "Kafka", "PostgreSQL", "Redis"],
-    "more": ["Django", "Node.js", "Express", "Socket.IO", "MongoDB", "MySQL", "SQLite", "Dataverse", "Firebase", "Supabase", "Nhost"]
+    "core": ["FastAPI", "Spring Boot"],
+    "more": ["Redis", "Kafka", "PostgreSQL", "Node.js", "MongoDB", "Dataverse"]
   },
   {
     "group": "Cloud and delivery",
-    "core": ["Azure", "Docker", "Kubernetes", "GitHub Actions"],
-    "more": ["AWS", "Google Cloud", "Terraform", "Azure Pipelines", "Vercel", "Nginx", "Power Automate", "Selenium", "Postman"]
+    "core": ["Docker", "Azure", "GitHub Actions"],
+    "more": ["Kubernetes", "AWS", "Google Cloud", "Terraform", "Vercel", "Power Automate"]
   },
   {
     "group": "Interfaces and graphics",
     "core": ["React", "Next.js", "Tailwind CSS"],
-    "more": ["Three.js", "shadcn/ui", "Bootstrap", "Power Apps", "Power Pages", "OpenGL", "SDL", "Unity", "Blender", "Qt", "GTK", "Tauri", "Figma"]
-  },
-  {
-    "group": "Linux and tools",
-    "core": ["Arch Linux", "Hyprland", "Quickshell"],
-    "more": ["CMake", "uv", "Poetry", "Arduino"]
+    "more": ["Three.js", "shadcn/ui", "OpenGL", "Unity", "Qt", "Figma"]
   }
 ]

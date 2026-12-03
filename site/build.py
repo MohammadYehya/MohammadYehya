@@ -5,6 +5,7 @@ Usage: python site/build.py path/to/main.pdf output_folder
 import hashlib
 import io
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -16,11 +17,11 @@ PAGE_WIDTH = 1640
 
 # Every entry has to have these, otherwise the publish stops and the live site keeps the old data.
 REQUIRED = {
-    "profile": ["name", "tagline", "role", "description", "about", "email", "links"],
-    "projects": ["name", "kind", "year", "text", "tech"],
+    "profile": ["name", "fullName", "role", "intro", "description", "place", "email", "links"],
+    "projects": ["name", "kind", "year", "text"],
     "skills": ["group", "core", "more"],
-    "jobs": ["company", "title", "start", "end", "result", "points"],
-    "education": ["school", "degree", "start", "end"],
+    "jobs": ["place", "role", "start", "end", "points"],
+    "education": ["place", "role", "start", "end", "points"],
     "awards": ["name", "year"],
     "certifications": ["name", "url"],
 }
@@ -38,8 +39,16 @@ def check(name, entries):
     for entry in entries if isinstance(entries, list) else [entries]:
         missing = [key for key in REQUIRED[name] if key not in entry]
         if missing:
-            label = entry.get("name") or entry.get("company") or entry.get("school") or name
+            label = entry.get("name") or entry.get("place") or name
             sys.exit(f"{name}: '{label}' is missing {', '.join(missing)}")
+
+
+def check_media(entries):
+    for entry in entries:
+        media = entry.get("media", {})
+        for file in [media.get("file"), media.get("poster")]:
+            if file and not (HERE / "media" / file).exists():
+                sys.exit(f"'{entry['name']}' uses {file}, which isn't in site/media")
 
 
 def render_cv(pdf, out):
@@ -85,6 +94,7 @@ def main():
     check("skills", skills)
     for part in ["jobs", "education", "awards", "certifications"]:
         check(part, experience[part])
+    check_media(projects)
 
     data = {
         "profile": profile,
@@ -93,6 +103,7 @@ def main():
         "experience": experience,
         "cv": render_cv(pdf, out),
     }
+    shutil.copytree(HERE / "media", out / "media", dirs_exist_ok=True)
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (out / "data.json").write_text(text, encoding="utf-8", newline="\n")
 

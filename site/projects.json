@@ -1,50 +1,55 @@
 [
   {
+    "name": "Replay Board",
+    "kind": "Built for Meta's Global AI Developer Hackathon",
+    "year": "2026",
+    "featured": true,
+    "text": "Turns a recorded lecture into a clean board, written out stroke by stroke in time with the voice. It also fills in writing hidden behind the teacher.",
+    "tech": ["Python", "SAM 3.1", "FastAPI", "React"],
+    "media": {
+      "file": "replay-board.mp4",
+      "poster": "replay-board.webp",
+      "w": 1440,
+      "h": 990,
+      "alt": "Handwritten maths appearing on a clean board while the teacher writes it in a small video",
+      "note": "Lecture from MIT OpenCourseWare"
+    },
+    "link": "https://github.com/MohammadYehya/replay-board"
+  },
+  {
     "name": "RFP automation",
     "kind": "Systems Limited",
     "year": "2026",
     "featured": true,
-    "before": "40 hours",
-    "figure": "8 hours",
-    "caption": "to answer a request for proposal, down from 40. Six LangGraph agents draft it, with about 30% better compliance accuracy.",
-    "text": "Six LangGraph agents answer a request for proposal in under 8 hours instead of 40, with about 30% better compliance accuracy.",
-    "tech": ["LangGraph", "MCP", "FastAPI", "Redis", "Azure"]
+    "text": "Six LangGraph agents read a client's request for proposal and write the answer.",
+    "tech": ["LangGraph", "MCP", "LangChain", "Python", "FastAPI"],
+    "compare": [
+      { "label": "By hand", "value": 40, "text": "40 hours" },
+      { "label": "With six agents", "value": 8, "text": "Under 8 hours" }
+    ]
   },
   {
-    "name": "Defect detection",
-    "kind": "Toyota Indus Motor Company, through Syslab.ai",
+    "name": "Toyota inspection",
+    "kind": "Syslab.ai",
     "year": "2024",
     "featured": true,
-    "figure": "98.7%",
-    "effect": "detect",
-    "caption": "accurate at spotting defects on the production line, at 30 frames a second, on up to nine cameras at once, shown live on a dashboard.",
-    "text": "Spots defects on Toyota's production line with 98.7% accuracy, on up to nine cameras at once.",
-    "tech": ["PyTorch", "YOLOv8", "FastAPI", "Next.js"],
-    "link": "https://github.com/MohammadYehya/imc_interface",
-    "linkLabel": "See the dashboard code"
-  },
-  {
-    "name": "Replay Board",
-    "kind": "Meta Global AI Developer Hackathon",
-    "year": "2026",
-    "featured": true,
-    "figure": "Replay",
-    "effect": "write",
-    "caption": "any lecture. It turns the recording into a clean board that rewrites itself stroke by stroke, in time with the voice.",
-    "text": "Turns a recorded lecture into a clean board that rewrites itself in time with the voice.",
-    "tech": ["Python", "SAM 3.1", "FastAPI", "React"],
-    "link": "https://github.com/MohammadYehya/replay-board"
+    "text": "Checks the sealant on the underside of each car at Toyota Indus Motor Company. 98.7% accurate, on up to nine cameras at once.",
+    "tech": ["PyTorch", "YOLOv8", "FastAPI", "Next.js", "TypeScript"],
+    "media": { "file": "toyota.webp", "w": 1280, "h": 720, "alt": "The underside of a car" }
   },
   {
     "name": "Critical event detection",
-    "kind": "arXiv paper, co-author",
+    "kind": "Co-author, on arXiv as Muhammad Yehya Hayati",
     "year": "2024",
     "featured": true,
-    "figure": "99.25%",
-    "effect": "traffic",
-    "caption": "F1 score on traffic incidents, and 91.59% on fires. A DenseNet and Transformer model for city video.",
-    "text": "Spots accidents and fires in city video. 99.25% F1 on traffic incidents, 91.59% on fires.",
-    "tech": ["TensorFlow", "Keras", "Computer vision"],
+    "text": "Watches city video and rates how serious a traffic or fire event is. 99.25% F1 on traffic, 91.59% on fires.",
+    "tech": ["TensorFlow", "Keras", "Python", "Scikit-learn"],
+    "media": {
+      "file": "paper.webp",
+      "w": 1040,
+      "h": 370,
+      "alt": "The title and authors of the paper, Context-Aware Detection of Mixed Critical Events using Video Classification"
+    },
     "link": "https://arxiv.org/abs/2411.15773v1",
     "linkLabel": "Read the paper"
   },
@@ -52,125 +57,49 @@
     "name": "LangGraph docs fix",
     "kind": "Open source",
     "year": "2025",
-    "featured": true,
-    "text": "Repaired the broken human-in-the-loop example in the official LangGraph docs.",
-    "tech": ["Python", "LangGraph"],
-    "link": "https://github.com/langchain-ai/langgraph/pull/5999",
-    "linkLabel": "Merged pull request"
-  },
-  {
-    "name": "VoltOS",
-    "kind": "Linux distribution",
-    "year": "2026",
-    "featured": true,
-    "text": "An Arch-based Linux distribution with an assistant that controls the whole desktop, through more than 12 tools.",
-    "tech": ["Arch Linux", "Quickshell", "MCP", "Ollama"],
-    "link": "https://github.com/volt-os",
-    "linkLabel": "See the project"
-  },
-  {
-    "name": "LinguaLink",
-    "kind": "Multilingual chat",
-    "year": "2024",
-    "featured": true,
-    "text": "Live chat that translates English to French in under 800 ms on average, load tested with 50 people.",
-    "tech": ["Next.js", "Socket.IO", "FastAPI", "TensorFlow"],
-    "link": "https://github.com/MohammadYehya/LinguaLink"
-  },
-  {
-    "name": "GridForge",
-    "kind": "Game engine",
-    "year": "2025",
-    "text": "A C++ engine for isometric games, built on SDL2 and OpenGL.",
-    "tech": ["C++", "OpenGL", "SDL2", "CMake"],
-    "link": "https://github.com/MohammadYehya/GridForge"
-  },
-  {
-    "name": "Graphite",
-    "kind": "Diagramming tool",
-    "year": "2025",
-    "text": "Turns a text prompt into a detailed diagram.",
-    "tech": [],
-    "link": "https://github.com/graphite-click",
-    "linkLabel": "See the project"
+    "text": "My fix to an example in the official docs was merged.",
+    "link": "https://github.com/langchain-ai/langgraph/pull/5999"
   },
   {
     "name": "TennisPredict",
     "kind": "Data science",
     "year": "2025",
-    "text": "Pick a tournament or two players and it predicts who wins, from historical match data.",
-    "tech": ["Pandas", "Scikit-learn", "TensorFlow"],
+    "text": "Predicts tennis results from 95,000 past matches.",
     "link": "https://github.com/MohammadYehya/TennisPredict"
   },
   {
-    "name": "TacticalTreats",
-    "kind": "Game",
-    "year": "2025",
-    "text": "A strategy game made in Unity, with a playable build in the releases.",
-    "tech": ["Unity", "C#", "Blender"],
-    "link": "https://github.com/MohammadYehya/TacticalTreats"
+    "name": "VoltOS",
+    "kind": "Linux distribution",
+    "year": "2026",
+    "text": "An Arch-based Linux distribution, still in alpha. It has an assistant that can control the desktop.",
+    "link": "https://github.com/volt-os"
   },
   {
-    "name": "CoinScope",
-    "kind": "Web app",
-    "year": "2025",
-    "text": "Live cryptocurrency prices streamed through Kafka.",
-    "tech": ["Kafka", "Node.js", "Socket.IO", "Docker"],
-    "link": "https://github.com/MohammadYehya/CoinScope"
-  },
-  {
-    "name": "Memento",
-    "kind": "Web app",
-    "year": "2025",
-    "text": "A photo library with accounts, uploads and favourites.",
-    "tech": ["Next.js", "Supabase"]
+    "name": "LinguaLink",
+    "kind": "Chat app",
+    "year": "2024",
+    "text": "Group chat with English to French translation built in.",
+    "link": "https://github.com/MohammadYehya/LinguaLink"
   },
   {
     "name": "Quantum edge detection",
     "kind": "Research",
     "year": "2024",
-    "text": "Finds edges in images on a quantum circuit, comparing three ways of encoding the pixels.",
-    "tech": ["Python", "Qiskit"],
+    "text": "Finds the edges in an image on a quantum circuit, comparing three ways of encoding the pixels.",
     "link": "https://github.com/MohammadYehya/Quantum_Edge_Detection"
   },
   {
-    "name": "Stock price predictor",
-    "kind": "Web app",
-    "year": "2024",
-    "text": "Forecasts a company's share price trend from its history.",
-    "tech": ["Keras", "Django", "Next.js"],
-    "link": "https://github.com/MohammadYehya/Stock-Price-Predictor-App"
+    "name": "GridForge",
+    "kind": "Game engine",
+    "year": "2025",
+    "text": "A C++ engine for isometric games, built on SDL and OpenGL.",
+    "link": "https://github.com/MohammadYehya/GridForge"
   },
   {
     "name": "Convex hull generator",
     "kind": "Algorithms",
     "year": "2023",
-    "text": "Draws convex hulls with several algorithms, including one taken from a research paper.",
-    "tech": ["JavaScript"],
-    "link": "https://github.com/MohammadYehya/ConvexHull_Generator"
-  },
-  {
-    "name": "Linux task manager",
-    "kind": "Systems",
-    "year": "2023",
-    "text": "A multi-threaded desktop app for watching processes and setting their priority and CPU affinity.",
-    "tech": ["C", "GTK", "Glade"],
-    "link": "https://github.com/MohammadYehya/Linux_Based_Task_Manager"
-  },
-  {
-    "name": "Huffman file compressor",
-    "kind": "Command line",
-    "year": "2022",
-    "text": "Compresses text and bitmap files with Huffman encoding.",
-    "tech": ["C++"],
-    "link": "https://github.com/MohammadYehya/Huffman_Encoding_File_Compression"
-  },
-  {
-    "name": "2048 in assembly",
-    "kind": "Command line",
-    "year": "2022",
-    "text": "The sliding tile game, written for the 8086.",
-    "tech": ["x86 assembly"],
-    "link": "https://github.com/MohammadYehya/Assembly_2048"
+    "text": "Draws hulls with several algorithms, including one I rebuilt from a research paper.",
+    "link": "https://mohammadyehya.github.io/ConvexHull_Generator/"
   }
 ]

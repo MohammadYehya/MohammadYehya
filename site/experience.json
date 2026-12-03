@@ -1,49 +1,57 @@
 {
   "jobs": [
     {
-      "company": "Systems Limited",
-      "title": "Associate Consultant",
+      "place": "Systems Limited",
+      "role": "Associate Consultant",
       "start": "2025-07",
       "end": "2026-08",
-      "result": "40 hours of proposal work, now under 8",
+      "result": "Proposals that used to take 40 hours now take under 8.",
       "points": [
         "Designed the six-agent system that answers requests for proposal.",
-        "Built chequebook tracking for Mashreq Bank in Java and Spring Boot. It handles over 500 requests a day.",
-        "Automated CI/CD across several business units and cut manual deployment work by 40%."
+        "Built chequebook tracking for Mashreq Bank in Spring Boot, handling 500+ requests a day.",
+        "Automated CI/CD across business units, cutting manual deployment work by 40%.",
+        "Found and fixed a bug that sent every outside API call with the wrong credentials."
       ]
     },
     {
-      "company": "Imperium Dynamics",
-      "title": "Software Engineer Intern",
+      "place": "Imperium Dynamics",
+      "role": "Software Engineer Intern",
       "start": "2025-04",
       "end": "2025-06",
-      "result": "About 60% less manual data entry",
+      "result": "Cut manual data entry by about 60%.",
       "points": [
         "Wrote C# plugins for Microsoft Dataverse.",
         "Connected Dynamics 365 to outside services, with records in sync every 15 minutes."
       ]
     },
     {
-      "company": "Syslab.ai",
-      "title": "Research Assistant and Full Stack ML Engineer",
+      "place": "Syslab.ai",
+      "role": "Research Assistant and Full Stack ML Engineer",
       "start": "2023-11",
       "end": "2024-09",
-      "result": "Toyota's defects caught with 98.7% accuracy",
+      "result": "Built sealant inspection for Toyota that's 98.7% accurate.",
       "points": [
-        "Shipped real-time defect detection for Toyota Indus Motor Company.",
-        "Used augmentation to grow a training set from 5,000 to over 20,000 samples, which made the models about 15% more robust.",
-        "Fine-tuned models and built the product around them for EyeconAI."
+        "It checks cars in real time, at 30 frames a second.",
+        "Used augmentation to grow a training set from 5,000 to 20,000+ samples.",
+        "Fine-tuned models for EyeconAI, about 12% more accurate than the baseline, and built the web app around them."
       ]
     }
   ],
   "education": [
-    { "school": "University College Dublin", "degree": "MSc Advanced Artificial Intelligence", "start": "2026-09", "end": "2027-08" },
     {
-      "school": "FAST NUCES, Karachi",
-      "degree": "BSc Computer Science",
+      "place": "University College Dublin",
+      "role": "MSc Advanced Artificial Intelligence",
+      "start": "2026-09",
+      "end": "2027-08",
+      "points": ["Looking for a full-time placement, 17 May to 29 August 2027."]
+    },
+    {
+      "place": "FAST NUCES, Karachi",
+      "role": "BSc Computer Science",
       "start": "2021-08",
       "end": "2025-06",
-      "note": "3.90 GPA, summa cum laude, top 0.5% of the class"
+      "result": "Graduated in the top 0.5% of my class, GPA 3.90/4.00.",
+      "points": []
     }
   ],
   "awards": [
@@ -55,37 +63,30 @@
   "certifications": [
     {
       "name": "Azure AI Fundamentals",
-      "code": "AI-900",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/5290D9046C16C22?sharingId=31B8B51663DCA340"
     },
     {
       "name": "Azure Fundamentals",
-      "code": "AZ-900",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/4D41A80F9460F08D?sharingId=31B8B51663DCA340"
     },
     {
       "name": "Azure Data Fundamentals",
-      "code": "DP-900",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/57B97DDDBDD0B602?sharingId=31B8B51663DCA340"
     },
     {
       "name": "GitHub Actions",
-      "code": "GH-200",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/D777DC1275EEBC67?sharingId=31B8B51663DCA340"
     },
     {
       "name": "GitHub Foundations",
-      "code": "GH-900",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/35D9770C7FF71E2?sharingId=31B8B51663DCA340"
     },
     {
       "name": "AI Business Professional",
-      "code": "AB-730",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/9828F17DF3767535?sharingId=31B8B51663DCA340"
     },
     {
       "name": "AI Transformation Leader",
-      "code": "AB-731",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/E7BC828CACB72A8F?sharingId=31B8B51663DCA340"
     }
   ]
