@@ -1,0 +1,37 @@
+[
+  {
+    "group": "AI and machine learning",
+    "core": ["LangGraph", "PyTorch", "TensorFlow", "MCP", "Fine-tuning", "RAG"],
+    "more": ["LangChain", "LangSmith", "Langflow", "CrewAI", "n8n", "Ollama", "LoRA and QLoRA", "Transformers", "OpenCV", "Keras", "Scikit-learn", "JuMP", "NumPy", "Pandas", "SciPy", "Matplotlib", "Seaborn", "Power BI", "CUDA", "Qiskit"]
+  },
+  {
+    "group": "Evaluation and MLOps",
+    "core": ["RAGAS", "DeepEval", "MLflow", "Weights & Biases"],
+    "more": ["FAISS", "ChromaDB", "Pinecone"]
+  },
+  {
+    "group": "Languages",
+    "core": ["Python", "TypeScript", "C++", "Rust", "SQL"],
+    "more": ["Julia", "JavaScript", "Java", "C", "C#", "Bash", "x86 assembly", "Power Fx", "LaTeX"]
+  },
+  {
+    "group": "Backend and data",
+    "core": ["FastAPI", "Spring Boot", "Kafka", "PostgreSQL", "Redis"],
+    "more": ["Django", "Node.js", "Express", "Socket.IO", "MongoDB", "MySQL", "SQLite", "Dataverse", "Firebase", "Supabase", "Nhost"]
+  },
+  {
+    "group": "Cloud and delivery",
+    "core": ["Azure", "Docker", "Kubernetes", "GitHub Actions"],
+    "more": ["AWS", "Google Cloud", "Terraform", "Azure Pipelines", "Vercel", "Nginx", "Power Automate", "Selenium", "Postman"]
+  },
+  {
+    "group": "Interfaces and graphics",
+    "core": ["React", "Next.js", "Tailwind CSS"],
+    "more": ["Three.js", "shadcn/ui", "Bootstrap", "Power Apps", "Power Pages", "OpenGL", "SDL", "Unity", "Blender", "Qt", "GTK", "Tauri", "Figma"]
+  },
+  {
+    "group": "Linux and tools",
+    "core": ["Arch Linux", "Hyprland", "Quickshell"],
+    "more": ["CMake", "uv", "Poetry", "Arduino"]
+  }
+]

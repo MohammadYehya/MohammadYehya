@@ -1,0 +1,47 @@
+name: Publish Site Data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/Publish_Site_Data.yml'
+  # A release made by a workflow can't start another one, so this waits for the CV build instead.
+  workflow_run:
+    workflows: [Build Resume PDF]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          sparse-checkout: site
+      - name: Get the latest CV
+        run: gh release download latest --pattern main.pdf --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: pip install --quiet --break-system-packages pymupdf pillow
+      - run: python3 site/build.py main.pdf out
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+      - id: pages
+        uses: actions/deploy-pages@v5

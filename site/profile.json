@@ -1,0 +1,14 @@
+{
+  "name": "Mohammad Yehya",
+  "tagline": "AI engineer, doing an MSc in Advanced AI at UCD in Dublin. I build agents and vision systems.",
+  "role": "AI and machine learning engineer",
+  "description": "Mohammad Yehya is an AI engineer in Dublin who builds multi-agent systems, computer vision and the pipelines behind them.",
+  "availability": { "text": "Open to a full-time placement", "from": "2027-05-17", "to": "2027-08-29" },
+  "about": "I'm Mohammad Yehya Hayati. I've spent two years building AI and software across banking, consulting and applied research.",
+  "email": "mohammad7446@gmail.com",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/MohammadYehya" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohammad-yehya" },
+    { "label": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/users/MohammadYehya/" }
+  ]
+}
