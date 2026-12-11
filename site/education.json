@@ -1,0 +1,104 @@
+{
+  "schools": [
+    {
+      "logo": "logos/ucd.png",
+      "title": "Master of Science in Advanced Artificial Intelligence",
+      "location": "University College Dublin, Dublin, Ireland",
+      "startDate": "Sep 2026",
+      "endDate": "Aug 2027 (Expected)",
+      "desc": ""
+    },
+    {
+      "logo": "logos/FAST.png",
+      "title": "BS in Computer Science",
+      "location": "FAST NUCES, Karachi, Pakistan",
+      "startDate": "Aug 2021",
+      "endDate": "Jun 2025",
+      "desc": "GPA 3.9/4, Summa Cum Laude (Top 0.5%)"
+    },
+    {
+      "logo": "logos/highbrow.png",
+      "title": "GCE A Levels",
+      "location": "Highbrow College, Karachi, Pakistan",
+      "startDate": "Aug 2019",
+      "endDate": "Jul 2021",
+      "desc": "2 A*s, 3 As"
+    },
+    {
+      "logo": "logos/beaconhouse.png",
+      "title": "GCE O Levels",
+      "location": "Beaconhouse School System, Karachi, Pakistan",
+      "startDate": "Aug 2016",
+      "endDate": "Jun 2019",
+      "desc": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Fundamentals",
+      "code": "AZ-900",
+      "group": "Cloud and platform",
+      "badge": "badges/az900.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/4D41A80F9460F08D?sharingId=31B8B51663DCA340",
+      "skills": [
+        "Azure"
+      ]
+    },
+    {
+      "name": "Azure Data Fundamentals",
+      "code": "DP-900",
+      "group": "Cloud and platform",
+      "badge": "badges/dp900.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/57B97DDDBDD0B602?sharingId=31B8B51663DCA340",
+      "skills": [
+        "Azure"
+      ]
+    },
+    {
+      "name": "Azure AI Fundamentals",
+      "code": "AI-900",
+      "group": "AI",
+      "badge": "badges/ai900.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/5290D9046C16C22?sharingId=31B8B51663DCA340",
+      "skills": [
+        "Azure"
+      ]
+    },
+    {
+      "name": "GitHub Foundations",
+      "code": "GH-900",
+      "group": "Cloud and platform",
+      "badge": "badges/gh900.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/35D9770C7FF71E2?sharingId=31B8B51663DCA340",
+      "skills": [
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "code": "GH-200",
+      "group": "Cloud and platform",
+      "badge": "badges/gh200.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/D777DC1275EEBC67?sharingId=31B8B51663DCA340",
+      "skills": [
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "AI Business Professional",
+      "code": "AB-730",
+      "group": "AI",
+      "badge": "badges/ab730.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/9828F17DF3767535?sharingId=31B8B51663DCA340",
+      "skills": []
+    },
+    {
+      "name": "AI Transformation Leader",
+      "code": "AB-731",
+      "group": "AI",
+      "badge": "badges/ab731.webp",
+      "link": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/E7BC828CACB72A8F?sharingId=31B8B51663DCA340",
+      "skills": []
+    }
+  ]
+}

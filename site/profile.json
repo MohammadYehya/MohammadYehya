@@ -1,15 +1,13 @@
 {
-  "name": "Mohammad Yehya",
-  "fullName": "Mohammad Yehya Hayati",
-  "role": "AI and machine learning engineer",
-  "intro": "I'm an AI engineer in Dublin, doing my master's at UCD. I like turning hard problems into simple, useful software.",
-  "description": "Mohammad Yehya is an AI engineer in Dublin who builds multi-agent systems, computer vision and the pipelines behind them.",
-  "availability": { "text": "Open to a full-time AI placement", "from": "2027-05-17", "to": "2027-08-29" },
-  "place": "Dublin, Ireland",
+  "name": "Mohammad",
+  "lastname": "Yehya",
   "email": "mohammad7446@gmail.com",
   "phone": "+353 89 941 3926",
-  "links": [
-    { "label": "GitHub", "url": "https://github.com/MohammadYehya" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohammad-yehya" }
-  ]
+  "location": "Dublin, Ireland",
+  "timeZone": "Europe/Dublin",
+  "profession": "AI / Machine Learning Engineer",
+  "about": "I'm a developer based in Dublin, Ireland, doing my MSc in Advanced Artificial Intelligence at University College Dublin. I love learning and using different technologies as well as enjoy working on impactful, end-to-end solutions, especially those that combine AI, system design, and real-world problem solving.",
+  "github": "https://github.com/MohammadYehya",
+  "linkedin": "https://www.linkedin.com/in/mohammad-yehya/",
+  "credentials": "https://learn.microsoft.com/en-us/users/MohammadYehya/"
 }

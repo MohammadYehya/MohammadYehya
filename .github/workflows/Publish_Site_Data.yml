@@ -38,7 +38,7 @@ jobs:
         run: gh release download latest --pattern main.pdf --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: pip install --quiet --break-system-packages pymupdf pillow
+      # Needs only Python and Chrome, which the runner already has (Chrome measures the logos)
       - run: python3 site/build.py main.pdf out
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -1,93 +1,150 @@
-{
-  "jobs": [
-    {
-      "place": "Systems Limited",
-      "role": "Associate Consultant",
-      "start": "2025-07",
-      "end": "2026-08",
-      "result": "Proposals that used to take 40 hours now take under 8.",
-      "points": [
-        "Designed the six-agent system that answers requests for proposal.",
-        "Built chequebook tracking for Mashreq Bank in Spring Boot, handling 500+ requests a day.",
-        "Automated CI/CD across business units, cutting manual deployment work by 40%.",
-        "Found and fixed a bug that sent every outside API call with the wrong credentials."
-      ]
-    },
-    {
-      "place": "Imperium Dynamics",
-      "role": "Software Engineer Intern",
-      "start": "2025-04",
-      "end": "2025-06",
-      "result": "Cut manual data entry by about 60%.",
-      "points": [
-        "Wrote C# plugins for Microsoft Dataverse.",
-        "Connected Dynamics 365 to outside services, with records in sync every 15 minutes."
-      ]
-    },
-    {
-      "place": "Syslab.ai",
-      "role": "Research Assistant and Full Stack ML Engineer",
-      "start": "2023-11",
-      "end": "2024-09",
-      "result": "Built sealant inspection for Toyota that's 98.7% accurate.",
-      "points": [
-        "It checks cars in real time, at 30 frames a second.",
-        "Used augmentation to grow a training set from 5,000 to 20,000+ samples.",
-        "Fine-tuned models for EyeconAI, about 12% more accurate than the baseline, and built the web app around them."
-      ]
-    }
-  ],
-  "education": [
-    {
-      "place": "University College Dublin",
-      "role": "MSc Advanced Artificial Intelligence",
-      "start": "2026-09",
-      "end": "2027-08",
-      "points": ["Looking for a full-time placement, 17 May to 29 August 2027."]
-    },
-    {
-      "place": "FAST NUCES, Karachi",
-      "role": "BSc Computer Science",
-      "start": "2021-08",
-      "end": "2025-06",
-      "result": "Graduated in the top 0.5% of my class, GPA 3.90/4.00.",
-      "points": []
-    }
-  ],
-  "awards": [
-    { "name": "First place, Database Odyssey", "year": "2025" },
-    { "name": "First place, Openhouse Database Project", "year": "2024" },
-    { "name": "First place, Procom Math Olympiad", "year": "2023" },
-    { "name": "Runner-up, Coder's Cup Speed Programming", "year": "2021" }
-  ],
-  "certifications": [
-    {
-      "name": "Azure AI Fundamentals",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/5290D9046C16C22?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "Azure Fundamentals",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/4D41A80F9460F08D?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "Azure Data Fundamentals",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/57B97DDDBDD0B602?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "GitHub Actions",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/D777DC1275EEBC67?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "GitHub Foundations",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/35D9770C7FF71E2?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "AI Business Professional",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/9828F17DF3767535?sharingId=31B8B51663DCA340"
-    },
-    {
-      "name": "AI Transformation Leader",
-      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MohammadYehya/E7BC828CACB72A8F?sharingId=31B8B51663DCA340"
-    }
-  ]
-}
+[
+  {
+    "logo": "logos/SystemsLimited.svg",
+    "wideLogo": true,
+    "title": "Systems Limited",
+    "brand": "#F26223",
+    "positions": [
+      "Associate Consultant"
+    ],
+    "location": "Karachi, Pakistan",
+    "dates": [
+      "Jul 2025",
+      "Aug 2026"
+    ],
+    "headline": "Proposals in under 8 hours instead of about 40, a bank service handling 500+ requests a day, 40% less manual deployment",
+    "points": [
+      {
+        "text": "Architected RFPAnalyzer's 6-agent LangGraph system. Writing a proposal went from about 40 hours to under 8.",
+        "bold": "about 40 hours to under 8",
+        "project": "RFPAnalyzer"
+      },
+      {
+        "text": "Built chequebook tracking for Mashreq Bank in Java and Spring Boot, handling 500+ requests a day.",
+        "bold": "500+ requests a day"
+      },
+      {
+        "text": "Automated CI/CD pipelines across business units, cutting manual deployment work by 40%.",
+        "bold": "40%"
+      }
+    ],
+    "tech": [
+      "FastAPI",
+      "Azure"
+    ]
+  },
+  {
+    "logo": "logos/imperiumdynamics.png",
+    "title": "Imperium Dynamics",
+    "brand": "#8B2FE6",
+    "positions": [
+      "Software Engineer Intern"
+    ],
+    "location": "Karachi, Pakistan",
+    "dates": [
+      "Apr 2025",
+      "Jun 2025"
+    ],
+    "headline": "About 60% less manual data entry, with records syncing every 15 minutes",
+    "points": [
+      {
+        "text": "Helped build custom apps and automate business processes on Power Platform and Dynamics 365 CRM."
+      },
+      {
+        "text": "Wrote C# plugins for Dataverse and connected Dynamics 365 to outside APIs, syncing records every 15 minutes.",
+        "bold": "every 15 minutes"
+      },
+      {
+        "text": "Cut manual data entry by about 60%.",
+        "bold": "about 60%"
+      }
+    ],
+    "tech": [
+      "Power Apps",
+      "Power Automate",
+      "Power Pages",
+      "PowerFX",
+      "Power BI",
+      "Dataverse"
+    ]
+  },
+  {
+    "logo": "logos/toyotaimc.png",
+    "title": "Toyota Indus Motor Company",
+    "brand": "#E0001A",
+    "positions": [
+      "Full Stack ML Engineer (Final Year Project, through EyeconAI)"
+    ],
+    "location": "Karachi, Pakistan",
+    "dates": [
+      "Oct 2024",
+      "May 2025"
+    ],
+    "headline": "Live sealant checks at 30 FPS, across up to 9 camera feeds",
+    "points": [
+      {
+        "text": "Built a computer vision system that finds the sealant with YOLO and passes or fails it with a Vision Transformer in PyTorch, with a live dashboard in Next.js."
+      },
+      {
+        "text": "It runs at 30 FPS across up to 9 camera feeds, each model in its own Docker container.",
+        "bold": "30 FPS"
+      },
+      {
+        "text": "Added an AI check that makes sure assembly steps happen in the right order."
+      }
+    ],
+    "project": "Sealant Inspection System",
+    "tech": [
+      "Next.js",
+      "FastAPI",
+      "YOLO"
+    ]
+  },
+  {
+    "logo": "logos/eyeconai.png",
+    "title": "EyeconAI",
+    "brand": "#2F9FE8",
+    "positions": [
+      "Intern ML Engineer"
+    ],
+    "location": "Karachi, Pakistan",
+    "dates": [
+      "Jun 2024",
+      "Sep 2024"
+    ],
+    "headline": "A full-stack web app with sign-in and cloud APIs, and models about 12% more accurate",
+    "points": [
+      {
+        "text": "Built EyeconAI's full-stack web app in Next.js, Express.js and FastAPI, with sign-in, 5+ REST endpoints and cloud deployment."
+      },
+      {
+        "text": "Fine-tuned context-aware models in TensorFlow and PyTorch, about 12% more accurate than the baseline.",
+        "bold": "about 12% more accurate"
+      }
+    ]
+  },
+  {
+    "logo": "logos/syslabai-mark.svg",
+    "title": "Syslab.ai",
+    "brand": "#0D6CC1",
+    "positions": [
+      "Research Assistant & Full Stack Machine Learning Engineer"
+    ],
+    "location": "Karachi, Pakistan",
+    "dates": [
+      "Nov 2023",
+      "Sep 2024"
+    ],
+    "headline": "Training data grown from 5,000 to 20,000+ samples, and a dashboard that halved analysis time",
+    "points": [
+      {
+        "text": "Grew the training data from 5,000 to 20,000+ samples with data augmentation, making the models about 15% more robust.",
+        "bold": "5,000 to 20,000+ samples"
+      },
+      {
+        "text": "Built a Next.js and TailwindCSS dashboard tracking 10+ metrics across 4 model variants, halving analysis time.",
+        "bold": "halving analysis time"
+      }
+    ]
+  }
+]

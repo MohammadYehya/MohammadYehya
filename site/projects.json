@@ -1,105 +1,770 @@
 [
   {
-    "name": "Replay Board",
-    "kind": "Built for Meta's Global AI Developer Hackathon",
-    "year": "2026",
-    "featured": true,
-    "text": "Turns a recorded lecture into a clean board, written out stroke by stroke in time with the voice. It also fills in writing hidden behind the teacher.",
-    "tech": ["Python", "SAM 3.1", "FastAPI", "React"],
-    "media": {
-      "file": "replay-board.mp4",
-      "poster": "replay-board.webp",
-      "w": 1440,
-      "h": 990,
-      "alt": "Handwritten maths appearing on a clean board while the teacher writes it in a small video",
-      "note": "Lecture from MIT OpenCourseWare"
+    "title": "RFPAnalyzer",
+    "Logo": null,
+    "type": "Web Application",
+    "description": "An internal tool I built at Systems Limited. Six LangGraph agents read a client's Request for Proposal and write the proposal, slides included. It cut proposal writing from about 40 hours to under 8.",
+    "summary": "A 6-agent LangGraph system that cut proposal writing from about 40 hours to under 8.",
+    "startDate": "Oct 2025",
+    "endDate": "Aug 2026",
+    "link": "",
+    "demo": {
+      "file": "rfp.mp4",
+      "poster": "rfp.webp",
+      "alt": "Key lines being marked in a client's request while six parts of the proposal are written at once"
     },
-    "link": "https://github.com/MohammadYehya/replay-board"
+    "tech": [
+      "Next.js",
+      "shadcn/ui",
+      "FastAPI",
+      "WebSocket",
+      "Redis",
+      "Docker",
+      "Azure",
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "MCP"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Interface",
+          "tech": [
+            "Next.js",
+            "shadcn/ui"
+          ]
+        },
+        {
+          "role": "Backend",
+          "tech": [
+            "FastAPI",
+            "WebSocket",
+            "Python",
+            "Redis"
+          ]
+        },
+        {
+          "role": "Agents",
+          "tech": [
+            "LangGraph",
+            "LangChain",
+            "MCP"
+          ]
+        }
+      ],
+      "runsOn": [
+        "Docker",
+        "Azure"
+      ]
+    }
   },
   {
-    "name": "RFP automation",
-    "kind": "Systems Limited",
-    "year": "2026",
-    "featured": true,
-    "text": "Six LangGraph agents read a client's request for proposal and write the answer.",
-    "tech": ["LangGraph", "MCP", "LangChain", "Python", "FastAPI"],
-    "compare": [
-      { "label": "By hand", "value": 40, "text": "40 hours" },
-      { "label": "With six agents", "value": 8, "text": "Under 8 hours" }
+    "title": "Sealant Inspection System",
+    "Logo": null,
+    "type": "Web Application",
+    "description": "A sealant inspection system for Toyota's assembly line, built as my final year project with EyeconAI. Up to 9 cameras stream to a YOLO model that finds the sealant and a Vision Transformer that passes or fails it, and a Next.js dashboard shows every feed live at 30 FPS.",
+    "summary": "Live sealant checks for Toyota, on up to 9 cameras at once.",
+    "startDate": "Oct 2024",
+    "endDate": "May 2025",
+    "link": "https://github.com/MohammadYehya/imc_interface",
+    "demo": {
+      "file": "toyota.mp4",
+      "poster": "toyota.webp",
+      "alt": "The sealant around a wheel arch being checked from one end to the other"
+    },
+    "tech": [
+      "YOLO",
+      "Python",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "FastAPI",
+      "PyTorch",
+      "Transformers",
+      "Docker",
+      "WebSocket"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Input",
+          "tech": [],
+          "other": [
+            "Up to 9 camera feeds"
+          ]
+        },
+        {
+          "role": "Model",
+          "tech": [
+            "Python",
+            "PyTorch",
+            "YOLO",
+            "Transformers"
+          ],
+          "other": [
+            "YOLOv8",
+            "Vision Transformer"
+          ]
+        },
+        {
+          "role": "Streaming backend",
+          "tech": [
+            "FastAPI",
+            "WebSocket"
+          ]
+        },
+        {
+          "role": "Dashboard",
+          "tech": [
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "shadcn/ui"
+          ]
+        }
+      ],
+      "runsOn": [
+        "Docker"
+      ]
+    }
+  },
+  {
+    "title": "Replay Board",
+    "Logo": null,
+    "type": "Hackathon Project",
+    "description": "Built for Meta's Global AI Developer Hackathon. It turns a recorded lecture into a clean board that redraws the writing stroke by stroke, in sync with the teacher's voice, and even fills in what the teacher is hiding.",
+    "summary": "Turns a recorded lecture into a clean board that redraws the writing in time with the voice.",
+    "startDate": "Nov 2026",
+    "endDate": "Nov 2026",
+    "link": "https://github.com/MohammadYehya/replay-board",
+    "demo": {
+      "file": "replay-board.mp4",
+      "poster": "replay-board.webp",
+      "alt": "A teacher writing maths on a blackboard, next to the clean board Replay Board makes from it",
+      "credit": [
+        {
+          "label": "lecture by David Jerison, MIT OpenCourseWare",
+          "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+        },
+        {
+          "label": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ]
+    },
+    "tech": [
+      "Python",
+      "SAM 3.1",
+      "FastAPI",
+      "React",
+      "Three.js"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Input",
+          "tech": [],
+          "other": [
+            "Lecture video"
+          ]
+        },
+        {
+          "role": "Backend",
+          "tech": [
+            "FastAPI",
+            "Python"
+          ]
+        },
+        {
+          "role": "Meta models",
+          "tech": [
+            "SAM 3.1"
+          ],
+          "other": [
+            "Muse Spark",
+            "Muse Voice Transcribe"
+          ]
+        },
+        {
+          "role": "Player",
+          "tech": [
+            "React",
+            "Three.js"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "title": "TennisPredict",
+    "Logo": null,
+    "type": "Analytical & Predictive Study",
+    "description": "An in-depth data analysis and notebook that allows users to set a tournament or select two tennis players and predict the match winner based on historical data, player statistics, and advanced machine learning models. Its XGBoost model predicts 67% of unseen matches correctly, and got 73% of the 2025 Australian Open right.",
+    "summary": "Predicts tennis matches. Its XGBoost model gets 67% of unseen matches right.",
+    "startDate": "Feb 2025",
+    "endDate": "May 2025",
+    "link": "https://github.com/MohammadYehya/TennisPredict",
+    "demo": {
+      "file": "tennis.mp4",
+      "poster": "tennis.webp",
+      "alt": "Sinner's and Alcaraz's ratings changing match by match, until the model gives Sinner a 71% chance of winning"
+    },
+    "tech": [
+      "XGBoost",
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "scikit-learn",
+      "TensorFlow",
+      "Keras"
     ]
   },
   {
-    "name": "Toyota inspection",
-    "kind": "Syslab.ai",
-    "year": "2024",
-    "featured": true,
-    "text": "Checks the sealant on the underside of each car at Toyota Indus Motor Company. 98.7% accurate, on up to nine cameras at once.",
-    "tech": ["PyTorch", "YOLOv8", "FastAPI", "Next.js", "TypeScript"],
-    "media": { "file": "toyota.webp", "w": 1280, "h": 720, "alt": "The underside of a car" }
-  },
-  {
-    "name": "Critical event detection",
-    "kind": "Co-author, on arXiv as Muhammad Yehya Hayati",
-    "year": "2024",
-    "featured": true,
-    "text": "Watches city video and rates how serious a traffic or fire event is. 99.25% F1 on traffic, 91.59% on fires.",
-    "tech": ["TensorFlow", "Keras", "Python", "Scikit-learn"],
-    "media": {
-      "file": "paper.webp",
-      "w": 1040,
-      "h": 370,
-      "alt": "The title and authors of the paper, Context-Aware Detection of Mixed Critical Events using Video Classification"
+    "title": "LangGraph Documentation Fix",
+    "Logo": null,
+    "type": "Open Source Contribution",
+    "description": "A merged fix to the official LangGraph Human-in-the-Loop documentation, repairing an example that didn't run by replacing a deprecated attribute and correcting two undefined-variable references.",
+    "summary": "A merged fix to a broken example in LangGraph's Human-in-the-Loop docs.",
+    "startDate": "Sep 2025",
+    "endDate": "Sep 2025",
+    "link": "https://github.com/langchain-ai/langgraph/pull/5999",
+    "demo": {
+      "file": "langgraph-fix.mp4",
+      "poster": "langgraph-fix.webp",
+      "alt": "Four mistakes being corrected in the example's code"
     },
+    "tech": [
+      "LangGraph",
+      "Python"
+    ]
+  },
+  {
+    "title": "Context-Aware Detection of Mixed Critical Events using Video Classification",
+    "Logo": null,
+    "type": "Research (arXiv preprint, since withdrawn)",
+    "description": "Models created to detect mixed-critical events through computer vision. Worked on detecting traffic incidents and fires in video with a DenseNet-Transformer model.",
+    "summary": "A DenseNet-Transformer model that spots traffic incidents and fires in video.",
+    "startDate": "Feb 2024",
+    "endDate": "Dec 2024",
     "link": "https://arxiv.org/abs/2411.15773v1",
-    "linkLabel": "Read the paper"
+    "demo": {
+      "file": "context-detection.svg",
+      "alt": "Video frames going through DenseNet and a Transformer four at a time, and each clip labelled Normal, Fire or Traffic incident"
+    },
+    "tech": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "NumPy",
+      "scikit-learn",
+      "LaTeX"
+    ]
   },
   {
-    "name": "LangGraph docs fix",
-    "kind": "Open source",
-    "year": "2025",
-    "text": "My fix to an example in the official docs was merged.",
-    "link": "https://github.com/langchain-ai/langgraph/pull/5999"
+    "title": "Quantum Edge Detection",
+    "Logo": null,
+    "type": "Research",
+    "description": "A Quantum Edge Detection algorithm using different Quantum Encoding strategies along with a modified Quantum Hadamard Edge Detection (QHED) Algorithm.",
+    "summary": "Edge detection with quantum circuits, using a modified QHED algorithm.",
+    "startDate": "Oct 2024",
+    "endDate": "Dec 2024",
+    "link": "https://github.com/MohammadYehya/Quantum_Edge_Detection",
+    "demo": {
+      "file": "quantum.svg",
+      "alt": "A pixel image, and the edges found in it as a scan runs down it"
+    },
+    "tech": [
+      "Python",
+      "Qiskit",
+      "NumPy",
+      "SciPy",
+      "Matplotlib"
+    ]
   },
   {
-    "name": "TennisPredict",
-    "kind": "Data science",
-    "year": "2025",
-    "text": "Predicts tennis results from 95,000 past matches.",
-    "link": "https://github.com/MohammadYehya/TennisPredict"
+    "title": "LinguaLink",
+    "Logo": "logos/LinguaLink.png",
+    "type": "Web Application",
+    "description": "A real-time chat app with AI translation, so people can talk without sharing a language. Any message can be translated with a click, by a translation model I trained and served with FastAPI.",
+    "summary": "A real-time chat app that translates messages with its own translation model.",
+    "startDate": "Apr 2024",
+    "endDate": "Jun 2024",
+    "link": "https://github.com/MohammadYehya/LinguaLink",
+    "demo": {
+      "file": "lingualink.svg",
+      "alt": "A chat message being translated to French, by hovering over it and clicking Translate to French"
+    },
+    "tech": [
+      "Python",
+      "Next.js",
+      "Express.js",
+      "FastAPI",
+      "Keras",
+      "TensorFlow",
+      "Socket.IO"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Interface",
+          "tech": [
+            "Next.js"
+          ]
+        },
+        {
+          "role": "Chat server",
+          "tech": [
+            "Express.js",
+            "Socket.IO"
+          ]
+        },
+        {
+          "role": "Translation model",
+          "tech": [
+            "Python",
+            "FastAPI",
+            "Keras",
+            "TensorFlow"
+          ]
+        }
+      ]
+    }
   },
   {
-    "name": "VoltOS",
-    "kind": "Linux distribution",
-    "year": "2026",
-    "text": "An Arch-based Linux distribution, still in alpha. It has an assistant that can control the desktop.",
-    "link": "https://github.com/volt-os"
+    "title": "Stock Price Predictor App",
+    "Logo": null,
+    "type": "Web Application",
+    "description": "An application to predict the trend of a specific company's market value based on its past and current trend available on yfinance. A team project with Bilal Sohail Mirza, who put our code on his GitHub.",
+    "summary": "A team project that predicts where a company's share price is heading, from its history on yfinance.",
+    "startDate": "Mar 2024",
+    "endDate": "May 2024",
+    "link": "https://github.com/MohammadYehya/Stock-Price-Predictor-App",
+    "demo": {
+      "file": "stock-predictor.svg",
+      "alt": "A line of past prices, then 100 days predicted one at a time, each from the 60 days before it"
+    },
+    "tech": [
+      "Python",
+      "Next.js",
+      "Tailwind CSS",
+      "Django",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "scikit-learn",
+      "Keras"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Data",
+          "tech": [
+            "Pandas",
+            "NumPy"
+          ],
+          "other": [
+            "yfinance"
+          ]
+        },
+        {
+          "role": "Model",
+          "tech": [
+            "Python",
+            "scikit-learn",
+            "Keras"
+          ]
+        },
+        {
+          "role": "Backend",
+          "tech": [
+            "Django",
+            "Matplotlib"
+          ]
+        },
+        {
+          "role": "Interface",
+          "tech": [
+            "Next.js",
+            "Tailwind CSS"
+          ]
+        }
+      ]
+    }
   },
   {
-    "name": "LinguaLink",
-    "kind": "Chat app",
-    "year": "2024",
-    "text": "Group chat with English to French translation built in.",
-    "link": "https://github.com/MohammadYehya/LinguaLink"
+    "title": "VoltOS",
+    "Logo": "logos/VoltOS.png",
+    "type": "Linux Distribution",
+    "description": "A Linux distribution based on Arch Linux that I'm building. The base Hyprland desktop is set up, with a custom Quickshell setup, a built-in AI assistant with system controls and various scripts to enhance user experience planned.",
+    "summary": "My own Arch-based Linux distribution, with a Hyprland desktop and Quickshell.",
+    "startDate": "Nov 2025",
+    "endDate": "Present",
+    "link": "https://github.com/volt-os",
+    "demo": {
+      "file": "voltos.svg",
+      "alt": "Hyprland tiling a terminal running fastfetch, the Hyprland config, the Quickshell bar file and a second terminal, then a switch to workspace 2 to update with pacman, and back"
+    },
+    "tech": [
+      "Arch Linux",
+      "Hyprland",
+      "Qt",
+      "Quickshell",
+      "Bash",
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Ollama"
+    ]
   },
   {
-    "name": "Quantum edge detection",
-    "kind": "Research",
-    "year": "2024",
-    "text": "Finds the edges in an image on a quantum circuit, comparing three ways of encoding the pixels.",
-    "link": "https://github.com/MohammadYehya/Quantum_Edge_Detection"
+    "title": "GridForge",
+    "Logo": "logos/GridForge.png",
+    "type": "Framework",
+    "description": "A game engine created using SDL2 & OpenGL to enhance development of isometric games.",
+    "summary": "A small engine for isometric games, written in C++ with SDL2 and OpenGL.",
+    "startDate": "Dec 2024",
+    "endDate": "Present",
+    "link": "https://github.com/MohammadYehya/GridForge",
+    "demo": {
+      "file": "gridforge.svg",
+      "alt": "A flat grid turning into an isometric one, blocks being placed on it, and the tile under the cursor being picked out"
+    },
+    "tech": [
+      "C++",
+      "CMake",
+      "OpenGL",
+      "SDL"
+    ]
   },
   {
-    "name": "GridForge",
-    "kind": "Game engine",
-    "year": "2025",
-    "text": "A C++ engine for isometric games, built on SDL and OpenGL.",
-    "link": "https://github.com/MohammadYehya/GridForge"
+    "title": "TacticalTreats",
+    "Logo": null,
+    "type": "Game",
+    "description": "TacticalTreats is a strategy game made in Unity and C#, with its models made in Blender.",
+    "summary": "A strategy game made in Unity and C#.",
+    "startDate": "Jan 2025",
+    "endDate": "May 2025",
+    "link": "https://github.com/MohammadYehya/TacticalTreats",
+    "demo": {
+      "file": "tacticaltreats.svg",
+      "alt": "A round seen from above: a player is shot three times, the scoreboard counts it, and they respawn five seconds later"
+    },
+    "tech": [
+      "Unity",
+      "C#",
+      "Blender"
+    ]
   },
   {
-    "name": "Convex hull generator",
-    "kind": "Algorithms",
-    "year": "2023",
-    "text": "Draws hulls with several algorithms, including one I rebuilt from a research paper.",
-    "link": "https://mohammadyehya.github.io/ConvexHull_Generator/"
+    "title": "Memento",
+    "Logo": "logos/Memento.webp",
+    "type": "Web Application",
+    "description": "A web app for keeping photos, with sign-in and sign-out, photo uploads and favourites.",
+    "summary": "A web app for keeping photos, with sign-in, uploads and favourites.",
+    "startDate": "Feb 2025",
+    "endDate": "Mar 2025",
+    "link": "https://github.com/MohammadYehya/Memento",
+    "demo": {
+      "file": "memento.svg",
+      "alt": "Signing in, uploading a photo, hearting two photos, then opening Favourites"
+    },
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Supabase"
+    ]
+  },
+  {
+    "title": "CoinScope",
+    "Logo": "logos/CoinScope.png",
+    "type": "Web Application",
+    "description": "CoinScope is a real-time cryptocurrency tracker that shows live prices and how they've moved.",
+    "summary": "Tracks cryptocurrency prices in real time.",
+    "startDate": "Jan 2025",
+    "endDate": "Feb 2025",
+    "link": "https://github.com/MohammadYehya/CoinScope",
+    "demo": {
+      "file": "coinscope.mp4",
+      "poster": "coinscope.webp",
+      "alt": "The price of one cryptocurrency changing as it comes in, then another"
+    },
+    "tech": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Apache Kafka",
+      "Node.js",
+      "Socket.IO",
+      "WebSocket",
+      "Docker"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Source",
+          "tech": [],
+          "other": [
+            "Online crypto API"
+          ]
+        },
+        {
+          "role": "Producer",
+          "tech": [
+            "Node.js"
+          ]
+        },
+        {
+          "role": "Stream",
+          "tech": [
+            "Apache Kafka"
+          ],
+          "other": [
+            "ZooKeeper"
+          ]
+        },
+        {
+          "role": "Consumer",
+          "tech": [
+            "Node.js",
+            "Socket.IO",
+            "WebSocket"
+          ]
+        },
+        {
+          "role": "Interface",
+          "tech": [
+            "Next.js",
+            "React",
+            "Tailwind CSS",
+            "shadcn/ui"
+          ]
+        }
+      ],
+      "runsOn": [
+        "Docker"
+      ]
+    }
+  },
+  {
+    "title": "Portfolio Website",
+    "Logo": null,
+    "type": "Website",
+    "description": "The site you're looking at: my projects, work and CV in one place. Built with Next.js and Tailwind, and published to GitHub Pages by a GitHub Actions workflow whenever I push.",
+    "summary": "This site, built with Next.js and published to GitHub Pages on every push.",
+    "startDate": "Feb 2025",
+    "endDate": "Present",
+    "link": "https://github.com/MohammadYehya/mohammadyehya.github.io",
+    "demo": {
+      "file": "portfolio.svg",
+      "alt": "A git push running the site's GitHub Actions steps one by one, until the site is live"
+    },
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "GitHub Actions"
+    ],
+    "system": {
+      "stages": [
+        {
+          "role": "Site",
+          "tech": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Tailwind CSS",
+            "shadcn/ui"
+          ]
+        },
+        {
+          "role": "Build and publish",
+          "tech": [
+            "GitHub Actions"
+          ]
+        },
+        {
+          "role": "Hosting",
+          "tech": [],
+          "other": [
+            "GitHub Pages"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "title": "Synq ",
+    "Logo": "logos/Synq.png",
+    "type": "Web Application",
+    "description": "A real-time collaborative workspace that keeps teams and files in perfect sync. Share folders, edit documents, and collaborate effortlessly with instant updates and secure cloud storage.",
+    "startDate": "",
+    "endDate": "Present",
+    "link": "",
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Supabase",
+      "DrizzleORM",
+      "Socket.IO",
+      "Stripe"
+    ],
+    "hidden": true
+  },
+  {
+    "title": "Convex Hull Generator",
+    "Logo": null,
+    "type": "Web Application",
+    "description": "Generates convex hulls using different algorithms. Also implemented an algorithm explained in a research paper.",
+    "summary": "Draws convex hulls with several algorithms, including one from a research paper.",
+    "startDate": "Oct 2023",
+    "endDate": "Dec 2023",
+    "link": "https://github.com/MohammadYehya/ConvexHull_Generator",
+    "demo": {
+      "file": "convex-hull.mp4",
+      "poster": "convex-hull.webp",
+      "alt": "A line being wrapped around a group of dots, one corner at a time"
+    },
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ]
+  },
+  {
+    "title": "Linux-based Task Manager",
+    "Logo": null,
+    "type": "Linux Application",
+    "description": "A multi-threaded Linux app that shows what each process is using, and sets its priority and CPU affinity through Linux system calls.",
+    "summary": "A multi-threaded Linux task manager that sets process priorities and CPU affinity.",
+    "startDate": "Apr 2023",
+    "endDate": "Jun 2023",
+    "link": "https://github.com/MohammadYehya/Linux_Based_Task_Manager",
+    "demo": {
+      "file": "task-manager.svg",
+      "alt": "A process given a lower priority and two fewer cores, then the CPU graph scrolling on the Performance tab"
+    },
+    "tech": [
+      "C",
+      "GTK",
+      "Glade",
+      "Bash"
+    ]
+  },
+  {
+    "title": "Huffman Encoding File Compression",
+    "Logo": null,
+    "type": "CLI Application",
+    "description": "A file compression application that is based on Huffman Encoding created in C++. It can only encode .txt and .bmp files and is completely CLI based.",
+    "summary": "Compresses .txt and .bmp files with Huffman coding, from the command line.",
+    "startDate": "Oct 2022",
+    "endDate": "Dec 2022",
+    "link": "https://github.com/MohammadYehya/Huffman_Encoding_File_Compression",
+    "demo": {
+      "file": "huffman.svg",
+      "alt": "The letters of abracadabra counted and built into a tree, then the word written in 23 bits instead of 88"
+    },
+    "tech": [
+      "C++"
+    ]
+  },
+  {
+    "title": "Assembly 2048",
+    "Logo": null,
+    "type": "CLI Application",
+    "description": "A simple 2048 replica made on CLI using MASM 8086. Some features include a main menu and movement of the numbers using arrow keys.",
+    "summary": "2048 in the terminal, written in x86 assembly (MASM).",
+    "startDate": "Oct 2022",
+    "endDate": "Dec 2022",
+    "link": "https://github.com/MohammadYehya/Assembly_2048",
+    "demo": {
+      "file": "assembly-2048.svg",
+      "alt": "A few moves of 2048 in the terminal, merging tiles up to 256"
+    },
+    "tech": [
+      "x86 Assembly"
+    ]
+  },
+  {
+    "title": "Terminal Chess",
+    "Logo": null,
+    "type": "CLI Application",
+    "description": "Chess that runs in a Windows terminal, with a class for each piece. A team project for my Object Oriented Programming course.",
+    "summary": "Chess in a Windows terminal, a team project in C++.",
+    "startDate": "Mar 2022",
+    "endDate": "May 2022",
+    "link": "https://github.com/MohammadYehya/Terminal_Chess",
+    "demo": {
+      "file": "terminal-chess.svg",
+      "alt": "A four-move checkmate typed into the game's prompts, ending with White Wins"
+    },
+    "tech": [
+      "C++"
+    ]
+  },
+  {
+    "title": "Graphite",
+    "Logo": "logos/Graphite.png",
+    "type": "Web Application",
+    "description": "An AI tool that turns a text prompt into a detailed diagram.",
+    "summary": "Turns a text prompt into a diagram.",
+    "startDate": "",
+    "endDate": "Present",
+    "link": "",
+    "tech": []
+  },
+  {
+    "title": "AutoSprite",
+    "Logo": "logos/AutoSprite.png",
+    "type": "Web Application",
+    "description": "An AI-Based Auto Animator that takes a static sprite and auto-generates animations.",
+    "summary": "Takes a still sprite and animates it with AI.",
+    "startDate": "",
+    "endDate": "Present",
+    "link": "",
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TensorFlow"
+    ]
+  },
+  {
+    "title": "ComicVault",
+    "Logo": "logos/ComicVault.png",
+    "type": "Web Application",
+    "description": "An online library of all comics with realtime tracking of the latest link to where they are updated.",
+    "summary": "An online comic library that keeps track of where each comic's latest chapter is.",
+    "startDate": "",
+    "endDate": "Present",
+    "link": "",
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "FastAPI",
+      "PostgreSQL",
+      "Selenium"
+    ]
+  },
+  {
+    "title": "Real-time Face Recognition System",
+    "Logo": null,
+    "type": "Web Application",
+    "description": "An AI system for instant identity verification, detecting and recognising faces in live video.",
+    "summary": "Recognises faces in live video to verify who someone is.",
+    "startDate": "",
+    "endDate": "Present",
+    "link": "",
+    "tech": []
   }
 ]

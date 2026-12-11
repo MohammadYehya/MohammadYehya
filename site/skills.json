@@ -1,32 +1,2770 @@
 [
   {
-    "group": "AI and machine learning",
-    "core": ["LangGraph", "PyTorch", "TensorFlow", "MCP", "Fine-tuning"],
-    "more": ["RAG", "LangChain", "CrewAI", "LoRA and QLoRA", "Transformers", "Keras"]
+    "group": "Data Science & Artificial Intelligence",
+    "content": [
+      {
+        "name": "Keras",
+        "imgpath": "icons/keras.svg",
+        "proficiency": 2,
+        "note": "An autoencoder that learns to redraw clothes",
+        "parts": [
+          "Sequential models",
+          "Functional API",
+          "Layers",
+          "Callbacks",
+          "Custom layers",
+          "Transfer learning"
+        ],
+        "used": [
+          "Sequential models",
+          "Functional API",
+          "Layers",
+          "Custom layers",
+          "Transfer learning"
+        ]
+      },
+      {
+        "name": "TensorFlow",
+        "imgpath": "icons/tensorflow.svg",
+        "proficiency": 3,
+        "note": "A neural network that predicts tennis matches",
+        "parts": [
+          "Tensors",
+          "tf.data",
+          "Training loops",
+          "Saving models",
+          "GPU training",
+          "TensorBoard",
+          "TF Lite"
+        ],
+        "used": [
+          "Tensors",
+          "tf.data",
+          "Training loops",
+          "Saving models",
+          "GPU training",
+          "TensorBoard"
+        ]
+      },
+      {
+        "name": "PyTorch",
+        "imgpath": "icons/pytorch.svg",
+        "proficiency": 3,
+        "note": "Toyota's sealant checks, and models at EyeconAI",
+        "parts": [
+          "Tensors",
+          "nn.Module",
+          "Datasets and loaders",
+          "Training loops",
+          "Autograd",
+          "GPU training",
+          "Mixed precision",
+          "Distributed training"
+        ],
+        "used": [
+          "Tensors",
+          "nn.Module",
+          "Datasets and loaders",
+          "Training loops",
+          "Autograd",
+          "GPU training"
+        ]
+      },
+      {
+        "name": "LangChain",
+        "imgpath": "icons/langchain.svg",
+        "proficiency": 2,
+        "note": "RFP automation, and answering questions about videos",
+        "parts": [
+          "Chat models",
+          "Prompts",
+          "Tools",
+          "Retrievers",
+          "Output parsers",
+          "Document loaders",
+          "LCEL chains"
+        ],
+        "used": [
+          "Chat models",
+          "Prompts",
+          "Tools",
+          "Retrievers",
+          "Output parsers",
+          "Document loaders",
+          "LCEL chains"
+        ]
+      },
+      {
+        "name": "LangGraph",
+        "imgpath": "icons/langgraph.svg",
+        "proficiency": 3,
+        "note": "RFP automation's six agents, and a fix to the docs",
+        "parts": [
+          "State graphs",
+          "Multi-agent",
+          "Human-in-the-loop",
+          "Checkpointing",
+          "Streaming",
+          "Subgraphs",
+          "Tool calling"
+        ],
+        "used": [
+          "State graphs",
+          "Multi-agent",
+          "Human-in-the-loop",
+          "Checkpointing",
+          "Streaming",
+          "Subgraphs",
+          "Tool calling"
+        ]
+      },
+      {
+        "name": "LangSmith",
+        "imgpath": "icons/langsmith.svg",
+        "proficiency": 1,
+        "parts": [
+          "Tracing",
+          "Datasets",
+          "Evaluations",
+          "Prompt hub",
+          "Monitoring"
+        ],
+        "used": [
+          "Tracing",
+          "Evaluations"
+        ]
+      },
+      {
+        "name": "LangFlow",
+        "imgpath": "icons/langflow.svg",
+        "proficiency": 1,
+        "parts": [
+          "Visual flows",
+          "Components",
+          "Custom components",
+          "RAG flows",
+          "API export"
+        ],
+        "used": [
+          "Visual flows",
+          "Components",
+          "RAG flows"
+        ]
+      },
+      {
+        "name": "n8n",
+        "imgpath": "icons/n8n.svg",
+        "proficiency": 1,
+        "parts": [
+          "Workflows",
+          "Webhooks",
+          "AI agent nodes",
+          "Credentials",
+          "Code nodes",
+          "Self-hosting"
+        ],
+        "used": [
+          "Workflows",
+          "Webhooks",
+          "AI agent nodes"
+        ]
+      },
+      {
+        "name": "MCP",
+        "imgpath": "icons/mcp.svg",
+        "proficiency": 2,
+        "note": "Connects RFP automation's agents to their tools",
+        "parts": [
+          "Servers",
+          "Clients",
+          "Tools",
+          "Resources",
+          "Prompts",
+          "Transports"
+        ],
+        "used": [
+          "Servers",
+          "Clients",
+          "Tools",
+          "Resources",
+          "Prompts"
+        ]
+      },
+      {
+        "name": "CrewAI",
+        "imgpath": "icons/crewai.svg",
+        "proficiency": 1,
+        "parts": [
+          "Agents",
+          "Tasks",
+          "Crews",
+          "Tools",
+          "Processes",
+          "Memory"
+        ],
+        "used": [
+          "Agents"
+        ]
+      },
+      {
+        "name": "Ollama",
+        "imgpath": "icons/ollama.svg",
+        "proficiency": 2,
+        "parts": [
+          "Local models",
+          "Modelfiles",
+          "API",
+          "Embeddings",
+          "Quantised models"
+        ],
+        "used": [
+          "Local models",
+          "Modelfiles",
+          "API",
+          "Embeddings",
+          "Quantised models"
+        ]
+      },
+      {
+        "name": "scikit-learn",
+        "imgpath": "icons/scikit-learn.svg",
+        "proficiency": 2,
+        "note": "Decision trees and random forests in TennisPredict",
+        "parts": [
+          "Pipelines",
+          "Preprocessing",
+          "Classification",
+          "Regression",
+          "Clustering",
+          "Model selection",
+          "Metrics"
+        ],
+        "used": [
+          "Pipelines",
+          "Preprocessing",
+          "Classification",
+          "Regression",
+          "Clustering",
+          "Model selection",
+          "Metrics"
+        ]
+      },
+      {
+        "name": "XGBoost",
+        "imgpath": "icons/xgboost.png",
+        "proficiency": 2,
+        "note": "The match model in TennisPredict",
+        "parts": [
+          "Gradient boosting",
+          "Hyperparameter tuning",
+          "Feature importance",
+          "Early stopping",
+          "Cross-validation"
+        ],
+        "used": [
+          "Gradient boosting",
+          "Feature importance"
+        ]
+      },
+      {
+        "name": "Matplotlib",
+        "imgpath": "icons/matplotlib.svg",
+        "proficiency": 2,
+        "note": "Charts in TennisPredict and quantum edge detection",
+        "parts": [
+          "Line and bar plots",
+          "Subplots",
+          "Styling",
+          "Saving figures",
+          "Images",
+          "Animations"
+        ],
+        "used": [
+          "Line and bar plots",
+          "Subplots",
+          "Styling",
+          "Saving figures",
+          "Images",
+          "Animations"
+        ]
+      },
+      {
+        "name": "Seaborn",
+        "imgpath": "icons/seaborn.svg",
+        "proficiency": 2,
+        "note": "Comparing players' stats for TennisPredict",
+        "parts": [
+          "Distributions",
+          "Categorical plots",
+          "Heatmaps",
+          "Pair plots",
+          "Themes"
+        ],
+        "used": [
+          "Distributions",
+          "Categorical plots",
+          "Heatmaps",
+          "Pair plots",
+          "Themes"
+        ]
+      },
+      {
+        "name": "Power BI",
+        "imgpath": "icons/powerbi.svg",
+        "proficiency": 3,
+        "parts": [
+          "Reports",
+          "Power Query",
+          "DAX",
+          "Data models",
+          "Dashboards",
+          "Publishing"
+        ],
+        "used": [
+          "Reports",
+          "Power Query",
+          "Data models",
+          "Dashboards"
+        ]
+      },
+      {
+        "name": "NumPy",
+        "imgpath": "icons/numpy.svg",
+        "proficiency": 2,
+        "note": "TennisPredict and quantum edge detection",
+        "parts": [
+          "Arrays",
+          "Broadcasting",
+          "Vectorised maths",
+          "Indexing",
+          "Linear algebra",
+          "Random"
+        ],
+        "used": [
+          "Arrays",
+          "Broadcasting",
+          "Vectorised maths",
+          "Indexing",
+          "Linear algebra"
+        ]
+      },
+      {
+        "name": "Pandas",
+        "imgpath": "icons/pandas.svg",
+        "proficiency": 2,
+        "note": "Cleaning 95,000 matches for TennisPredict",
+        "parts": [
+          "DataFrames",
+          "Cleaning",
+          "groupby",
+          "Merging",
+          "Time series",
+          "Reading files",
+          "Pivot tables"
+        ],
+        "used": [
+          "DataFrames",
+          "Cleaning",
+          "groupby",
+          "Merging",
+          "Time series",
+          "Reading files",
+          "Pivot tables"
+        ]
+      },
+      {
+        "name": "SciPy",
+        "imgpath": "icons/scipy.svg",
+        "proficiency": 2,
+        "note": "Image filters in quantum edge detection",
+        "parts": [
+          "Optimisation",
+          "Statistics",
+          "Signal processing",
+          "Sparse matrices",
+          "Interpolation",
+          "Integration"
+        ],
+        "used": [
+          "Optimisation",
+          "Statistics"
+        ]
+      },
+      {
+        "name": "OpenCV",
+        "imgpath": "icons/opencv.svg",
+        "logoFit": "whole",
+        "proficiency": 1,
+        "parts": [
+          "Images and video",
+          "Filters",
+          "Contours",
+          "Transforms",
+          "Drawing",
+          "Camera capture",
+          "DNN module"
+        ],
+        "used": [
+          "Images and video",
+          "Filters",
+          "Contours",
+          "Transforms"
+        ]
+      },
+      {
+        "name": "YOLO",
+        "imgpath": "icons/ultralytics.png",
+        "proficiency": 3,
+        "note": "YOLOv8, for the sealant checks at Toyota",
+        "parts": [
+          "Object detection",
+          "Custom training",
+          "Real-time inference",
+          "Data labelling",
+          "Model export"
+        ],
+        "used": [
+          "Object detection",
+          "Custom training",
+          "Real-time inference"
+        ]
+      },
+      {
+        "name": "Transformers",
+        "imgpath": "icons/transformers.svg",
+        "proficiency": 1,
+        "note": "Experiments with SAM, CLIP and sentiment analysis",
+        "parts": [
+          "Pipelines",
+          "Tokenizers",
+          "Pretrained models",
+          "Fine-tuning",
+          "Trainer",
+          "LoRA",
+          "Hub"
+        ],
+        "used": [
+          "Pipelines",
+          "Tokenizers",
+          "Pretrained models",
+          "Fine-tuning",
+          "Trainer",
+          "LoRA",
+          "Hub"
+        ]
+      },
+      {
+        "name": "SAM 3.1",
+        "imgpath": "icons/sam.svg",
+        "proficiency": 2,
+        "note": "Finds the board and the teacher in Replay Board",
+        "parts": [
+          "Point prompts",
+          "Box prompts",
+          "Text prompts",
+          "Video tracking",
+          "Masks"
+        ],
+        "used": [
+          "Point prompts",
+          "Box prompts",
+          "Text prompts",
+          "Video tracking",
+          "Masks"
+        ]
+      },
+      {
+        "name": "MLflow",
+        "imgpath": "icons/mlflow.svg",
+        "proficiency": 1,
+        "parts": [
+          "Tracking runs",
+          "Metrics",
+          "Model registry",
+          "Artifacts",
+          "UI",
+          "Serving"
+        ],
+        "used": [
+          "Tracking runs"
+        ]
+      },
+      {
+        "name": "RAGAS",
+        "imgpath": "icons/ragas.svg",
+        "proficiency": 1,
+        "parts": [
+          "Faithfulness",
+          "Answer relevance",
+          "Context precision",
+          "Context recall",
+          "Test sets"
+        ],
+        "used": [
+          "Faithfulness"
+        ]
+      },
+      {
+        "name": "DeepEval",
+        "imgpath": "icons/deepeval.svg",
+        "proficiency": 1,
+        "parts": [
+          "Metrics",
+          "Test cases",
+          "LLM as a judge",
+          "G-Eval",
+          "Pytest runs",
+          "Datasets"
+        ],
+        "used": [
+          "Metrics"
+        ]
+      },
+      {
+        "name": "JuMP",
+        "imgpath": "icons/jump.svg",
+        "proficiency": 1,
+        "parts": [
+          "Models",
+          "Variables",
+          "Constraints",
+          "Objectives",
+          "Solvers",
+          "Mixed-integer"
+        ],
+        "used": [
+          "Models",
+          "Variables",
+          "Constraints",
+          "Objectives",
+          "Solvers",
+          "Mixed-integer"
+        ]
+      },
+      {
+        "name": "Stable-Baselines3",
+        "imgpath": "icons/sb3.webp",
+        "proficiency": 1,
+        "parts": [
+          "PPO",
+          "DQN",
+          "SAC",
+          "Custom envs",
+          "Callbacks",
+          "Vectorised envs"
+        ],
+        "used": [
+          "PPO"
+        ]
+      },
+      {
+        "name": "Gymnasium",
+        "imgpath": "icons/gymnasium.svg",
+        "proficiency": 1,
+        "parts": [
+          "Environments",
+          "Spaces",
+          "Step and reset",
+          "Wrappers",
+          "Custom envs"
+        ],
+        "used": [
+          "Environments",
+          "Spaces",
+          "Step and reset"
+        ]
+      },
+      {
+        "name": "AIF360",
+        "imgpath": "icons/aif360.svg",
+        "proficiency": 1,
+        "parts": [
+          "Fairness metrics",
+          "Bias mitigation",
+          "Pre-processing",
+          "Post-processing",
+          "Datasets"
+        ],
+        "used": [
+          "Fairness metrics",
+          "Bias mitigation",
+          "Pre-processing",
+          "Post-processing",
+          "Datasets"
+        ]
+      },
+      {
+        "name": "SHAP",
+        "imgpath": "icons/shap.png",
+        "logoFit": "whole",
+        "proficiency": 1,
+        "parts": [
+          "Shapley values",
+          "Tree explainers",
+          "Summary plots",
+          "Force plots",
+          "Deep explainers"
+        ],
+        "used": [
+          "Shapley values",
+          "Tree explainers",
+          "Summary plots"
+        ]
+      },
+      {
+        "name": "scikit-image",
+        "imgpath": "icons/scikit-image.webp",
+        "proficiency": 1,
+        "parts": [
+          "Filters",
+          "Segmentation",
+          "Morphology",
+          "Feature detection",
+          "Transforms"
+        ],
+        "used": [
+          "Filters",
+          "Segmentation",
+          "Feature detection",
+          "Transforms"
+        ]
+      },
+      {
+        "name": "Jupyter",
+        "imgpath": "icons/jupyter.svg",
+        "proficiency": 1,
+        "parts": [
+          "Notebooks",
+          "Kernels",
+          "Magics",
+          "Widgets",
+          "JupyterLab",
+          "Exporting"
+        ],
+        "used": [
+          "Notebooks",
+          "Kernels"
+        ]
+      },
+      {
+        "name": "Copilot Studio",
+        "imgpath": "icons/copilotstudio.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "AI Builder",
+        "imgpath": "icons/aibuilder.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      }
+    ]
   },
   {
-    "group": "Data and evaluation",
-    "core": ["RAGAS", "DeepEval", "Scikit-learn", "Pandas"],
-    "more": ["MLflow", "Weights & Biases", "FAISS", "ChromaDB", "Pinecone", "NumPy"]
+    "group": "Programming Languages",
+    "content": [
+      {
+        "name": "C",
+        "imgpath": "icons/c.svg",
+        "proficiency": 2,
+        "parts": [
+          "Pointers",
+          "Manual memory",
+          "Structs",
+          "Function pointers",
+          "Preprocessor",
+          "File I/O",
+          "Bit manipulation"
+        ],
+        "used": [
+          "Pointers",
+          "Manual memory",
+          "Structs",
+          "Function pointers",
+          "Preprocessor",
+          "File I/O",
+          "Bit manipulation"
+        ]
+      },
+      {
+        "name": "C++",
+        "imgpath": "icons/cpp.svg",
+        "proficiency": 2,
+        "note": "Chess in a terminal, and file compression",
+        "parts": [
+          "Classes",
+          "Templates",
+          "STL containers",
+          "Smart pointers",
+          "Move semantics",
+          "Operator overloading",
+          "Lambdas",
+          "Multithreading"
+        ],
+        "used": [
+          "Classes",
+          "Templates",
+          "STL containers",
+          "Move semantics",
+          "Operator overloading",
+          "Lambdas"
+        ]
+      },
+      {
+        "name": "Rust",
+        "imgpath": "icons/rust.svg",
+        "proficiency": 1,
+        "note": "LeetCode problems, and small exercises to learn it",
+        "parts": [
+          "Ownership",
+          "Traits",
+          "Lifetimes",
+          "Pattern matching",
+          "Error handling",
+          "Cargo",
+          "Async",
+          "Macros"
+        ],
+        "used": [
+          "Ownership",
+          "Traits",
+          "Pattern matching",
+          "Cargo",
+          "Macros"
+        ]
+      },
+      {
+        "name": "Go",
+        "imgpath": "icons/go.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "JavaScript",
+        "imgpath": "icons/js.png",
+        "logoFit": "bottom",
+        "proficiency": 2,
+        "note": "The convex hull generator",
+        "parts": [
+          "DOM",
+          "async / await",
+          "Closures",
+          "ES modules",
+          "Fetch API",
+          "Event loop",
+          "Classes"
+        ],
+        "used": [
+          "DOM",
+          "async / await",
+          "Closures",
+          "Fetch API",
+          "Event loop",
+          "Classes"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "imgpath": "icons/ts.png",
+        "logoFit": "bottom",
+        "proficiency": 2,
+        "note": "This website, and Toyota's inspection dashboard",
+        "parts": [
+          "Interfaces",
+          "Generics",
+          "Union types",
+          "Type narrowing",
+          "Utility types",
+          "Enums",
+          "tsconfig"
+        ],
+        "used": [
+          "Interfaces",
+          "Generics",
+          "Enums",
+          "tsconfig"
+        ]
+      },
+      {
+        "name": "Python",
+        "imgpath": "icons/python.svg",
+        "proficiency": 4,
+        "note": "Nearly all of my AI work",
+        "parts": [
+          "Type hints",
+          "async / await",
+          "Packaging",
+          "Decorators",
+          "Generators",
+          "Dataclasses",
+          "Multiprocessing",
+          "C extensions"
+        ],
+        "used": [
+          "Type hints",
+          "async / await",
+          "Packaging",
+          "Decorators",
+          "Generators",
+          "Dataclasses"
+        ]
+      },
+      {
+        "name": "C#",
+        "imgpath": "icons/csharp.svg",
+        "proficiency": 3,
+        "note": "Dataverse plugins, and the game TacticalTreats",
+        "parts": [
+          "Classes",
+          "Interfaces",
+          "LINQ",
+          "async / await",
+          "Generics",
+          "Delegates and events",
+          ".NET SDKs"
+        ],
+        "used": [
+          "Classes",
+          "Interfaces",
+          "async / await",
+          "Generics",
+          "Delegates and events"
+        ]
+      },
+      {
+        "name": "Dart",
+        "imgpath": "icons/dart.png",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "x86 Assembly",
+        "imgpath": "icons/x86.svg",
+        "proficiency": 2,
+        "note": "2048 in MASM 8086",
+        "parts": [
+          "Registers",
+          "Interrupts",
+          "Procedures",
+          "Stack",
+          "Memory addressing"
+        ],
+        "used": [
+          "Registers",
+          "Interrupts",
+          "Procedures"
+        ]
+      },
+      {
+        "name": "Bash",
+        "imgpath": "icons/bash.svg",
+        "proficiency": 2,
+        "parts": [
+          "Pipes and redirects",
+          "Loops and conditions",
+          "Functions",
+          "Scripts",
+          "sed, awk and grep",
+          "Cron jobs"
+        ],
+        "used": [
+          "Pipes and redirects",
+          "Loops and conditions",
+          "Functions",
+          "Scripts",
+          "Cron jobs"
+        ]
+      },
+      {
+        "name": "PowerFX",
+        "imgpath": "icons/powerfx.svg",
+        "proficiency": 3,
+        "parts": [
+          "Formulas",
+          "Collections",
+          "Patch",
+          "Delegation",
+          "Context variables",
+          "Named formulas"
+        ],
+        "used": [
+          "Formulas",
+          "Collections",
+          "Context variables",
+          "Named formulas"
+        ]
+      },
+      {
+        "name": "Java",
+        "imgpath": "icons/java.svg",
+        "proficiency": 3,
+        "note": "Chequebook tracking for Mashreq Bank",
+        "parts": [
+          "Classes",
+          "Interfaces",
+          "Collections",
+          "Streams",
+          "Generics",
+          "Exceptions",
+          "Multithreading",
+          "Maven"
+        ],
+        "used": [
+          "Classes",
+          "Interfaces",
+          "Collections",
+          "Streams",
+          "Generics",
+          "Exceptions",
+          "Maven"
+        ]
+      },
+      {
+        "name": "Julia",
+        "imgpath": "icons/julia.svg",
+        "proficiency": 1,
+        "note": "Optimisation models for my master's",
+        "parts": [
+          "Multiple dispatch",
+          "Arrays",
+          "Pkg",
+          "Type system",
+          "Macros",
+          "Plotting"
+        ],
+        "used": [
+          "Multiple dispatch",
+          "Arrays",
+          "Plotting"
+        ]
+      }
+    ]
   },
   {
-    "group": "Languages",
-    "core": ["Python", "TypeScript", "C++", "Java", "C#"],
-    "more": ["Rust", "SQL", "Julia", "JavaScript", "C", "Bash"]
+    "group": "Scripting & Markup",
+    "content": [
+      {
+        "name": "LaTeX",
+        "imgpath": "icons/latex.svg",
+        "proficiency": 2,
+        "parts": [
+          "Document classes",
+          "Maths",
+          "Tables",
+          "Figures",
+          "BibTeX",
+          "Custom macros",
+          "TikZ"
+        ],
+        "used": [
+          "Document classes",
+          "Maths",
+          "Tables",
+          "Figures",
+          "BibTeX",
+          "Custom macros"
+        ]
+      },
+      {
+        "name": "Markdown",
+        "imgpath": "icons/markdown.svg",
+        "proficiency": 4,
+        "parts": [
+          "Headings and lists",
+          "Tables",
+          "Code blocks",
+          "Links and images",
+          "Front matter",
+          "Maths"
+        ],
+        "used": [
+          "Headings and lists",
+          "Tables",
+          "Code blocks",
+          "Links and images",
+          "Front matter",
+          "Maths"
+        ]
+      },
+      {
+        "name": "YAML",
+        "imgpath": "icons/yaml.svg",
+        "logoFit": "whole",
+        "proficiency": 2,
+        "parts": [
+          "Maps and lists",
+          "Multi-line strings",
+          "Anchors",
+          "Compose files",
+          "CI workflows",
+          "K8s manifests"
+        ],
+        "used": [
+          "Maps and lists",
+          "Multi-line strings",
+          "Anchors",
+          "Compose files",
+          "CI workflows"
+        ]
+      }
+    ]
   },
   {
-    "group": "Backend and data",
-    "core": ["FastAPI", "Spring Boot"],
-    "more": ["Redis", "Kafka", "PostgreSQL", "Node.js", "MongoDB", "Dataverse"]
+    "group": "Frontend Development",
+    "content": [
+      {
+        "name": "HTML5",
+        "imgpath": "icons/html.svg",
+        "proficiency": 2,
+        "parts": [
+          "Semantic tags",
+          "Forms",
+          "Accessibility",
+          "Media",
+          "Canvas",
+          "Meta tags"
+        ],
+        "used": [
+          "Semantic tags",
+          "Forms",
+          "Accessibility",
+          "Media",
+          "Canvas",
+          "Meta tags"
+        ]
+      },
+      {
+        "name": "CSS3",
+        "imgpath": "icons/css.svg",
+        "proficiency": 2,
+        "parts": [
+          "Flexbox",
+          "Grid",
+          "Media queries",
+          "Custom properties",
+          "Animations",
+          "Container queries",
+          "Transitions"
+        ],
+        "used": [
+          "Flexbox",
+          "Grid",
+          "Media queries",
+          "Custom properties",
+          "Animations",
+          "Transitions"
+        ]
+      },
+      {
+        "name": "Bootstrap",
+        "imgpath": "icons/bootstrap.svg",
+        "proficiency": 1,
+        "parts": [
+          "Grid",
+          "Components",
+          "Utility classes",
+          "Breakpoints",
+          "Theming"
+        ],
+        "used": [
+          "Grid",
+          "Components"
+        ]
+      },
+      {
+        "name": "React",
+        "imgpath": "icons/react.svg",
+        "proficiency": 2,
+        "note": "Replay Board and CoinScope",
+        "parts": [
+          "Components",
+          "Hooks",
+          "State",
+          "Context",
+          "Effects",
+          "Custom hooks",
+          "Server components",
+          "Suspense"
+        ],
+        "used": [
+          "Components",
+          "Hooks",
+          "State",
+          "Context",
+          "Effects",
+          "Custom hooks",
+          "Server components",
+          "Suspense"
+        ]
+      },
+      {
+        "name": "Next.js",
+        "imgpath": "icons/nextjs.svg",
+        "proficiency": 3,
+        "note": "CoinScope and Toyota's dashboard",
+        "parts": [
+          "App Router",
+          "Server components",
+          "Static export",
+          "Route handlers",
+          "Server actions",
+          "Image optimisation",
+          "Middleware",
+          "Dynamic routes"
+        ],
+        "used": [
+          "App Router",
+          "Server components",
+          "Static export",
+          "Route handlers",
+          "Server actions",
+          "Image optimisation",
+          "Middleware",
+          "Dynamic routes"
+        ]
+      },
+      {
+        "name": "Tailwind CSS",
+        "imgpath": "icons/tailwind.svg",
+        "proficiency": 3,
+        "note": "CoinScope and Toyota's dashboard",
+        "parts": [
+          "Utility classes",
+          "Responsive variants",
+          "Theme config",
+          "Dark mode",
+          "Arbitrary values",
+          "Plugins",
+          "Animations"
+        ],
+        "used": [
+          "Utility classes",
+          "Responsive variants",
+          "Theme config",
+          "Dark mode",
+          "Animations"
+        ]
+      },
+      {
+        "name": "shadcn/ui",
+        "imgpath": "icons/shadcn.svg",
+        "proficiency": 2,
+        "note": "RFP automation, and Toyota's dashboard",
+        "parts": [
+          "Adding components",
+          "Theming",
+          "Forms",
+          "Dialogs",
+          "Data tables",
+          "Customising"
+        ],
+        "used": [
+          "Adding components",
+          "Theming",
+          "Forms",
+          "Dialogs",
+          "Data tables",
+          "Customising"
+        ]
+      },
+      {
+        "name": "Three.js",
+        "imgpath": "icons/ThreeJS.svg",
+        "proficiency": 2,
+        "note": "3D scenes in Replay Board",
+        "parts": [
+          "Scenes and cameras",
+          "Meshes",
+          "Materials",
+          "Lighting",
+          "GLTF models",
+          "Animation loop",
+          "Shaders",
+          "React Three Fiber"
+        ],
+        "used": [
+          "Scenes and cameras",
+          "Meshes",
+          "Materials",
+          "Lighting",
+          "GLTF models",
+          "Animation loop",
+          "Shaders",
+          "React Three Fiber"
+        ]
+      },
+      {
+        "name": "Flutter",
+        "imgpath": "icons/flutter.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Sycamore",
+        "imgpath": "icons/sycamore.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Power Apps",
+        "imgpath": "icons/powerapps.svg",
+        "proficiency": 3,
+        "parts": [
+          "Canvas apps",
+          "Model-driven apps",
+          "Dataverse tables",
+          "PowerFX",
+          "Custom connectors",
+          "Components"
+        ],
+        "used": [
+          "Canvas apps",
+          "Model-driven apps",
+          "Dataverse tables",
+          "PowerFX",
+          "Custom connectors",
+          "Components"
+        ]
+      },
+      {
+        "name": "Power Pages",
+        "imgpath": "icons/powerpages.svg",
+        "proficiency": 3,
+        "parts": [
+          "Pages and templates",
+          "Liquid",
+          "Web roles",
+          "Table permissions",
+          "Forms and lists",
+          "Web API"
+        ],
+        "used": [
+          "Pages and templates",
+          "Web roles",
+          "Table permissions"
+        ]
+      },
+      {
+        "name": "Vite",
+        "imgpath": "icons/vite.svg",
+        "proficiency": 1,
+        "parts": [
+          "Dev server",
+          "Builds",
+          "Config",
+          "Plugins",
+          "Env variables",
+          "Library mode"
+        ],
+        "used": [
+          "Dev server",
+          "Builds",
+          "Config"
+        ]
+      },
+      {
+        "name": "Blazor",
+        "imgpath": "icons/blazor.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      }
+    ]
   },
   {
-    "group": "Cloud and delivery",
-    "core": ["Docker", "Azure", "GitHub Actions"],
-    "more": ["Kubernetes", "AWS", "Google Cloud", "Terraform", "Vercel", "Power Automate"]
+    "group": "Backend Development",
+    "content": [
+      {
+        "name": "FastAPI",
+        "imgpath": "icons/fastapi.svg",
+        "proficiency": 3,
+        "note": "The backends of Replay Board and RFP automation",
+        "parts": [
+          "Routes",
+          "Pydantic models",
+          "Dependencies",
+          "async endpoints",
+          "WebSockets",
+          "Background tasks",
+          "Middleware",
+          "OpenAPI docs"
+        ],
+        "used": [
+          "Routes",
+          "Pydantic models",
+          "Dependencies",
+          "async endpoints",
+          "WebSockets",
+          "Background tasks",
+          "Middleware",
+          "OpenAPI docs"
+        ]
+      },
+      {
+        "name": "Django",
+        "imgpath": "icons/django.svg",
+        "proficiency": 2,
+        "parts": [
+          "Models and ORM",
+          "Views",
+          "Templates",
+          "Admin",
+          "Migrations",
+          "REST Framework",
+          "Auth"
+        ],
+        "used": [
+          "Models and ORM",
+          "REST Framework"
+        ]
+      },
+      {
+        "name": "Flask",
+        "imgpath": "icons/flask.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Actix",
+        "imgpath": "icons/actix.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Node.js",
+        "imgpath": "icons/node.png",
+        "proficiency": 2,
+        "note": "The price server behind CoinScope",
+        "parts": [
+          "Modules",
+          "File system",
+          "Event loop",
+          "Streams",
+          "HTTP server",
+          "Child processes",
+          "npm packages"
+        ],
+        "used": [
+          "Modules",
+          "File system",
+          "Event loop",
+          "Streams",
+          "HTTP server",
+          "Child processes",
+          "npm packages"
+        ]
+      },
+      {
+        "name": "Express.js",
+        "imgpath": "icons/express.png",
+        "proficiency": 3,
+        "parts": [
+          "Routing",
+          "Middleware",
+          "Request handling",
+          "Error handling",
+          "Static files",
+          "Auth"
+        ],
+        "used": [
+          "Routing",
+          "Middleware",
+          "Request handling",
+          "Error handling"
+        ]
+      },
+      {
+        "name": ".NET",
+        "imgpath": "icons/dotnet.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Socket.IO",
+        "imgpath": "icons/socketio.svg",
+        "proficiency": 2,
+        "note": "Live updates in CoinScope",
+        "parts": [
+          "Events",
+          "Rooms",
+          "Namespaces",
+          "Broadcasting",
+          "Acknowledgements",
+          "Reconnection"
+        ],
+        "used": [
+          "Events",
+          "Rooms",
+          "Namespaces",
+          "Broadcasting",
+          "Acknowledgements",
+          "Reconnection"
+        ]
+      },
+      {
+        "name": "WebSocket",
+        "imgpath": "icons/websocket.svg",
+        "proficiency": 2,
+        "parts": [
+          "Connections",
+          "Messages",
+          "Streaming data",
+          "Heartbeats",
+          "Reconnecting",
+          "Binary data"
+        ],
+        "used": [
+          "Connections",
+          "Messages",
+          "Streaming data",
+          "Binary data"
+        ]
+      },
+      {
+        "name": "Spring Boot",
+        "imgpath": "icons/springboot.svg",
+        "proficiency": 3,
+        "note": "Chequebook tracking, with 500+ requests a day",
+        "parts": [
+          "REST controllers",
+          "Dependency injection",
+          "Spring Data JPA",
+          "Configuration",
+          "Spring Security",
+          "Testing",
+          "Actuator"
+        ],
+        "used": [
+          "REST controllers",
+          "Dependency injection",
+          "Spring Data JPA",
+          "Configuration",
+          "Spring Security",
+          "Testing"
+        ]
+      }
+    ]
   },
   {
-    "group": "Interfaces and graphics",
-    "core": ["React", "Next.js", "Tailwind CSS"],
-    "more": ["Three.js", "shadcn/ui", "OpenGL", "Unity", "Qt", "Figma"]
+    "group": "DevOps & Cloud",
+    "content": [
+      {
+        "name": "Azure",
+        "imgpath": "icons/azure.svg",
+        "proficiency": 3,
+        "note": "Pipelines at Systems Limited, and three certifications",
+        "parts": [
+          "App Service",
+          "Azure OpenAI",
+          "Blob Storage",
+          "Functions",
+          "Container Apps",
+          "Cosmos DB",
+          "AI Search",
+          "Key Vault"
+        ],
+        "used": [
+          "App Service",
+          "Azure OpenAI",
+          "Blob Storage",
+          "Functions",
+          "Container Apps",
+          "Cosmos DB",
+          "AI Search",
+          "Key Vault"
+        ]
+      },
+      {
+        "name": "Azure DevOps",
+        "imgpath": "icons/azuredevops.svg",
+        "proficiency": 2,
+        "parts": [
+          "Pipelines",
+          "Repos",
+          "Boards",
+          "Artifacts",
+          "Release stages",
+          "Service connections"
+        ],
+        "used": [
+          "Pipelines",
+          "Repos",
+          "Boards",
+          "Artifacts",
+          "Release stages"
+        ]
+      },
+      {
+        "name": "AWS",
+        "imgpath": "icons/aws.svg",
+        "logoFit": "whole",
+        "proficiency": 1,
+        "parts": [
+          "EC2",
+          "S3",
+          "Lambda",
+          "IAM",
+          "RDS",
+          "CloudWatch"
+        ],
+        "used": [
+          "EC2"
+        ]
+      },
+      {
+        "name": "Google Cloud",
+        "imgpath": "icons/gcp.svg",
+        "proficiency": 1,
+        "parts": [
+          "Compute Engine",
+          "Cloud Storage",
+          "Cloud Run",
+          "Vertex AI",
+          "IAM",
+          "BigQuery"
+        ],
+        "used": [
+          "Compute Engine",
+          "Cloud Storage",
+          "Cloud Run",
+          "Vertex AI"
+        ]
+      },
+      {
+        "name": "Terraform",
+        "imgpath": "icons/terraform.svg",
+        "proficiency": 1,
+        "parts": [
+          "Providers",
+          "Resources",
+          "Variables",
+          "State",
+          "Modules",
+          "Plan and apply"
+        ],
+        "used": [
+          "Providers",
+          "Resources",
+          "Variables",
+          "State",
+          "Modules"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "imgpath": "icons/kubernetes.svg",
+        "proficiency": 1,
+        "parts": [
+          "Pods",
+          "Deployments",
+          "Services",
+          "Secrets and config",
+          "Ingress",
+          "Helm",
+          "kubectl"
+        ],
+        "used": [
+          "Pods",
+          "Deployments",
+          "kubectl"
+        ]
+      },
+      {
+        "name": "GitHub Actions",
+        "imgpath": "icons/githubactions.svg",
+        "proficiency": 3,
+        "note": "Publishes this website, and I'm certified in it",
+        "parts": [
+          "Workflows",
+          "Triggers",
+          "Jobs and steps",
+          "Secrets",
+          "Matrix builds",
+          "Reusable workflows",
+          "Pages deploys",
+          "Caching"
+        ],
+        "used": [
+          "Workflows",
+          "Triggers",
+          "Jobs and steps",
+          "Secrets",
+          "Matrix builds",
+          "Reusable workflows",
+          "Pages deploys",
+          "Caching"
+        ]
+      },
+      {
+        "name": "Docker",
+        "imgpath": "icons/docker.svg",
+        "proficiency": 2,
+        "note": "Containers for CoinScope and Toyota's inspection system",
+        "parts": [
+          "Dockerfiles",
+          "Compose",
+          "Multi-stage builds",
+          "Volumes",
+          "Networks",
+          "Registries",
+          "GPU containers"
+        ],
+        "used": [
+          "Dockerfiles",
+          "Compose",
+          "Multi-stage builds",
+          "Volumes",
+          "Networks"
+        ]
+      },
+      {
+        "name": "Vercel",
+        "imgpath": "icons/vercel.svg",
+        "proficiency": 1,
+        "parts": [
+          "Git deploys",
+          "Preview deploys",
+          "Env variables",
+          "Serverless functions",
+          "Custom domains",
+          "Analytics"
+        ],
+        "used": [
+          "Git deploys",
+          "Preview deploys",
+          "Serverless functions"
+        ]
+      },
+      {
+        "name": "Nginx",
+        "imgpath": "icons/nginx.svg",
+        "logoFit": "whole",
+        "proficiency": 1,
+        "parts": [
+          "Reverse proxy",
+          "Static files",
+          "SSL",
+          "Load balancing",
+          "Server blocks",
+          "Rewrites"
+        ],
+        "used": [
+          "Reverse proxy",
+          "Static files",
+          "SSL",
+          "Load balancing"
+        ]
+      },
+      {
+        "name": "Spaceship",
+        "imgpath": "icons/spaceship.png",
+        "proficiency": 1,
+        "parts": [
+          "Buying domains",
+          "DNS records",
+          "Email forwarding",
+          "Pointing to hosts",
+          "Renewals"
+        ],
+        "used": [
+          "Buying domains",
+          "DNS records",
+          "Pointing to hosts",
+          "Renewals"
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "imgpath": "icons/cloudflare.svg",
+        "proficiency": 3,
+        "parts": [
+          "DNS",
+          "Proxy and CDN",
+          "SSL",
+          "Pages",
+          "Workers",
+          "Tunnels",
+          "R2"
+        ],
+        "used": [
+          "DNS",
+          "Proxy and CDN",
+          "SSL",
+          "Pages",
+          "Workers",
+          "Tunnels",
+          "R2"
+        ]
+      },
+      {
+        "name": "Google Colab",
+        "imgpath": "icons/colab.png",
+        "proficiency": 1,
+        "parts": [
+          "Notebooks",
+          "Free GPUs",
+          "Drive mounting",
+          "Installing packages",
+          "Sharing",
+          "TPUs"
+        ],
+        "used": [
+          "Notebooks",
+          "Free GPUs",
+          "Drive mounting",
+          "Installing packages",
+          "Sharing",
+          "TPUs"
+        ]
+      }
+    ]
+  },
+  {
+    "group": "Databases",
+    "content": [
+      {
+        "name": "MongoDB",
+        "imgpath": "icons/mongodb.svg",
+        "proficiency": 1,
+        "parts": [
+          "Collections",
+          "Queries",
+          "Indexes",
+          "Aggregation",
+          "Mongoose",
+          "Atlas"
+        ],
+        "used": [
+          "Collections",
+          "Queries",
+          "Indexes",
+          "Aggregation"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "imgpath": "icons/postgres.png",
+        "proficiency": 2,
+        "note": "ComicVault, an online comic library",
+        "parts": [
+          "Tables and keys",
+          "Joins",
+          "Indexes",
+          "Transactions",
+          "Views",
+          "JSON columns",
+          "pgvector"
+        ],
+        "used": [
+          "Tables and keys",
+          "Joins",
+          "Indexes",
+          "Transactions",
+          "Views",
+          "JSON columns",
+          "pgvector"
+        ]
+      },
+      {
+        "name": "SurrealDB",
+        "imgpath": "icons/surrealdb.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Neo4J",
+        "imgpath": "icons/neo4j.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Redis",
+        "imgpath": "icons/redis.svg",
+        "proficiency": 2,
+        "note": "RFP automation at Systems Limited",
+        "parts": [
+          "Key-value",
+          "Caching",
+          "Pub/sub",
+          "Expiry",
+          "Lists and sets",
+          "Streams",
+          "Queues"
+        ],
+        "used": [
+          "Key-value",
+          "Caching",
+          "Pub/sub",
+          "Streams"
+        ]
+      },
+      {
+        "name": "SQLite",
+        "imgpath": "icons/sqlite.svg",
+        "proficiency": 1,
+        "parts": [
+          "Local files",
+          "Queries",
+          "Joins",
+          "Indexes",
+          "Python sqlite3",
+          "Migrations"
+        ],
+        "used": [
+          "Local files",
+          "Queries",
+          "Joins",
+          "Indexes",
+          "Python sqlite3",
+          "Migrations"
+        ]
+      },
+      {
+        "name": "Dataverse",
+        "imgpath": "icons/dataverse.svg",
+        "proficiency": 3,
+        "note": "C# plugins at Imperium Dynamics",
+        "parts": [
+          "Tables and columns",
+          "Relationships",
+          "Plugins",
+          "Business rules",
+          "Security roles",
+          "Web API",
+          "FetchXML"
+        ],
+        "used": [
+          "Tables and columns",
+          "Relationships",
+          "Plugins",
+          "Business rules",
+          "Security roles",
+          "FetchXML"
+        ]
+      },
+      {
+        "name": "Firebase",
+        "imgpath": "icons/firebase.png",
+        "proficiency": 1,
+        "parts": [
+          "Auth",
+          "Firestore",
+          "Realtime Database",
+          "Hosting",
+          "Storage",
+          "Cloud Functions"
+        ],
+        "used": [
+          "Firestore",
+          "Realtime Database"
+        ]
+      },
+      {
+        "name": "Supabase",
+        "imgpath": "icons/Supabase.svg",
+        "proficiency": 2,
+        "parts": [
+          "Postgres",
+          "Auth",
+          "Row-level security",
+          "Storage",
+          "Realtime",
+          "Edge functions"
+        ],
+        "used": [
+          "Postgres",
+          "Auth",
+          "Row-level security",
+          "Storage",
+          "Realtime",
+          "Edge functions"
+        ]
+      },
+      {
+        "name": "Nhost",
+        "imgpath": "icons/Nhost.svg",
+        "proficiency": 1,
+        "parts": [
+          "Postgres",
+          "GraphQL",
+          "Auth",
+          "Storage",
+          "Functions"
+        ],
+        "used": [
+          "Postgres",
+          "Storage"
+        ]
+      },
+      {
+        "name": "ChromaDB",
+        "imgpath": "icons/chromadb.svg",
+        "proficiency": 1,
+        "note": "Finds the right documents in my RAG experiments",
+        "parts": [
+          "Collections",
+          "Embeddings",
+          "Similarity search",
+          "Metadata filters",
+          "Persistence"
+        ],
+        "used": [
+          "Collections",
+          "Embeddings",
+          "Similarity search",
+          "Metadata filters",
+          "Persistence"
+        ]
+      },
+      {
+        "name": "Pinecone",
+        "imgpath": "icons/Pinecone.svg",
+        "proficiency": 1,
+        "parts": [
+          "Indexes",
+          "Upserts",
+          "Similarity search",
+          "Namespaces",
+          "Metadata filters",
+          "Hybrid search"
+        ],
+        "used": [
+          "Indexes",
+          "Similarity search"
+        ]
+      },
+      {
+        "name": "MySQL",
+        "imgpath": "icons/mysql.svg",
+        "proficiency": 1,
+        "parts": [
+          "Tables and keys",
+          "Joins",
+          "Indexes",
+          "Transactions",
+          "Stored procedures",
+          "Views"
+        ],
+        "used": [
+          "Tables and keys",
+          "Joins",
+          "Indexes",
+          "Transactions",
+          "Stored procedures",
+          "Views"
+        ]
+      },
+      {
+        "name": "FAISS",
+        "imgpath": "icons/sam.svg",
+        "proficiency": 1,
+        "parts": [
+          "Flat indexes",
+          "IVF indexes",
+          "HNSW",
+          "GPU search",
+          "Saving indexes",
+          "Quantisation"
+        ],
+        "used": [
+          "Saving indexes"
+        ]
+      }
+    ]
+  },
+  {
+    "group": "ORM",
+    "content": [
+      {
+        "name": "DrizzleORM",
+        "imgpath": "icons/DrizzleORM.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "group": "Payment Systems",
+    "content": [
+      {
+        "name": "Stripe",
+        "imgpath": "icons/Stripe.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "group": "Automation, Testing, & Debugging",
+    "content": [
+      {
+        "name": "Selenium",
+        "imgpath": "icons/selenium.svg",
+        "proficiency": 2,
+        "parts": [
+          "WebDriver",
+          "Locators",
+          "Waits",
+          "Headless runs",
+          "Scraping",
+          "Form filling"
+        ],
+        "used": [
+          "WebDriver",
+          "Locators",
+          "Headless runs",
+          "Scraping",
+          "Form filling"
+        ]
+      },
+      {
+        "name": "Postman",
+        "imgpath": "icons/postman.svg",
+        "proficiency": 1,
+        "parts": [
+          "Requests",
+          "Collections",
+          "Environments",
+          "Tests",
+          "Mock servers",
+          "Auth"
+        ],
+        "used": [
+          "Requests",
+          "Collections",
+          "Environments",
+          "Tests",
+          "Auth"
+        ]
+      },
+      {
+        "name": "ESLint",
+        "imgpath": "icons/eslint.svg",
+        "proficiency": 1,
+        "parts": [
+          "Rules",
+          "Config",
+          "Plugins",
+          "Auto-fix",
+          "TypeScript rules"
+        ],
+        "used": [
+          "Rules"
+        ]
+      },
+      {
+        "name": "pytest",
+        "imgpath": "icons/pytest.svg",
+        "proficiency": 1,
+        "parts": [
+          "Asserts",
+          "Fixtures",
+          "Parametrize",
+          "Mocking",
+          "Coverage",
+          "Async tests"
+        ],
+        "used": [
+          "Asserts",
+          "Fixtures",
+          "Mocking",
+          "Async tests"
+        ]
+      },
+      {
+        "name": "Vitest",
+        "imgpath": "icons/vitest.svg",
+        "proficiency": 1,
+        "parts": [
+          "Tests",
+          "Mocks",
+          "Snapshots",
+          "Coverage",
+          "Watch mode",
+          "DOM testing"
+        ],
+        "used": [
+          "Tests"
+        ]
+      },
+      {
+        "name": "Power Automate",
+        "imgpath": "icons/powerautomate.svg",
+        "proficiency": 3,
+        "note": "Approval workflows at Imperium Dynamics",
+        "parts": [
+          "Cloud flows",
+          "Triggers",
+          "Connectors",
+          "Approvals",
+          "Desktop flows",
+          "Expressions"
+        ],
+        "used": [
+          "Cloud flows",
+          "Triggers",
+          "Connectors",
+          "Approvals",
+          "Desktop flows",
+          "Expressions"
+        ]
+      }
+    ]
+  },
+  {
+    "group": "Computer Graphics",
+    "content": [
+      {
+        "name": "SDL",
+        "imgpath": "icons/SDL.svg",
+        "proficiency": 2,
+        "parts": [
+          "Windows",
+          "Rendering",
+          "Input events",
+          "Textures",
+          "Audio",
+          "Game loop"
+        ],
+        "used": [
+          "Windows",
+          "Rendering",
+          "Input events",
+          "Textures",
+          "Game loop"
+        ]
+      },
+      {
+        "name": "OpenGL",
+        "imgpath": "icons/opengl.svg",
+        "proficiency": 2,
+        "note": "GridForge, an isometric engine I've started",
+        "parts": [
+          "GLSL shaders",
+          "Buffers",
+          "Textures",
+          "Transforms",
+          "Lighting",
+          "Framebuffers"
+        ],
+        "used": [
+          "GLSL shaders",
+          "Buffers",
+          "Textures",
+          "Transforms",
+          "Lighting"
+        ]
+      },
+      {
+        "name": "Unity",
+        "imgpath": "icons/Unity.svg",
+        "proficiency": 2,
+        "note": "The game TacticalTreats",
+        "parts": [
+          "Scenes",
+          "GameObjects",
+          "C# scripts",
+          "Physics",
+          "Animation",
+          "UI",
+          "Builds"
+        ],
+        "used": [
+          "Scenes",
+          "Physics",
+          "Animation",
+          "UI"
+        ]
+      },
+      {
+        "name": "Blender",
+        "imgpath": "icons/blender.svg",
+        "proficiency": 2,
+        "parts": [
+          "Modelling",
+          "Materials",
+          "UV unwrapping",
+          "Rendering",
+          "Animation",
+          "Python scripting"
+        ],
+        "used": [
+          "Modelling",
+          "Materials",
+          "UV unwrapping",
+          "Rendering",
+          "Animation"
+        ]
+      },
+      {
+        "name": "Glade",
+        "imgpath": "icons/glade.svg",
+        "proficiency": 2,
+        "parts": [
+          "Designing UIs",
+          "Widgets",
+          "Signals",
+          "UI files",
+          "GtkBuilder"
+        ],
+        "used": [
+          "Designing UIs",
+          "Widgets",
+          "Signals",
+          "UI files",
+          "GtkBuilder"
+        ]
+      },
+      {
+        "name": "GTK",
+        "imgpath": "icons/gtk.svg",
+        "proficiency": 2,
+        "parts": [
+          "Widgets",
+          "Signals",
+          "Layouts",
+          "CSS styling",
+          "GtkBuilder",
+          "Main loop"
+        ],
+        "used": [
+          "Widgets",
+          "Signals",
+          "Layouts",
+          "CSS styling",
+          "GtkBuilder"
+        ]
+      },
+      {
+        "name": "Qt",
+        "imgpath": "icons/qt.svg",
+        "proficiency": 2,
+        "parts": [
+          "Widgets",
+          "Signals and slots",
+          "QML",
+          "Layouts",
+          "Qt Creator",
+          "Styling"
+        ],
+        "used": [
+          "Widgets",
+          "Signals and slots",
+          "QML",
+          "Layouts",
+          "Styling"
+        ]
+      }
+    ]
+  },
+  {
+    "group": "Others",
+    "content": [
+      {
+        "name": "CMake",
+        "imgpath": "icons/cmake.svg",
+        "proficiency": 2,
+        "parts": [
+          "Targets",
+          "Libraries",
+          "find_package",
+          "Build types",
+          "Generators",
+          "Install rules"
+        ],
+        "used": [
+          "Targets",
+          "Libraries",
+          "Build types",
+          "Install rules"
+        ]
+      },
+      {
+        "name": "Poetry",
+        "imgpath": "icons/poetry.svg",
+        "proficiency": 1,
+        "parts": [
+          "Dependencies",
+          "Lock files",
+          "Virtual envs",
+          "Building packages",
+          "Publishing",
+          "Dependency groups"
+        ],
+        "used": [
+          "Dependencies",
+          "Lock files",
+          "Virtual envs",
+          "Building packages",
+          "Dependency groups"
+        ]
+      },
+      {
+        "name": "UV",
+        "imgpath": "icons/uv.svg",
+        "proficiency": 2,
+        "parts": [
+          "Projects",
+          "Lock files",
+          "Virtual envs",
+          "Python versions",
+          "Running tools",
+          "pip interface"
+        ],
+        "used": [
+          "Projects",
+          "Lock files",
+          "Virtual envs",
+          "Python versions",
+          "Running tools",
+          "pip interface"
+        ]
+      },
+      {
+        "name": "NPM",
+        "imgpath": "icons/npm.svg",
+        "proficiency": 2,
+        "parts": [
+          "Installing packages",
+          "Scripts",
+          "package.json",
+          "Lock files",
+          "Publishing",
+          "Workspaces"
+        ],
+        "used": [
+          "Installing packages",
+          "Scripts",
+          "package.json",
+          "Lock files",
+          "Publishing",
+          "Workspaces"
+        ]
+      },
+      {
+        "name": "JWT",
+        "imgpath": "icons/jwt.svg",
+        "proficiency": 2,
+        "parts": [
+          "Signing",
+          "Verifying",
+          "Claims",
+          "Expiry",
+          "Refresh tokens",
+          "Auth headers"
+        ],
+        "used": [
+          "Signing",
+          "Verifying",
+          "Refresh tokens",
+          "Auth headers"
+        ]
+      },
+      {
+        "name": "Celery",
+        "imgpath": "icons/celery.svg",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "ElectronJS",
+        "imgpath": "icons/electron.png",
+        "proficiency": 1,
+        "parts": [],
+        "used": [],
+        "hidden": true
+      },
+      {
+        "name": "Tauri",
+        "imgpath": "icons/Tauri.svg",
+        "proficiency": 1,
+        "parts": [
+          "Rust commands",
+          "Web frontend",
+          "Windows",
+          "File system",
+          "Bundling",
+          "Plugins"
+        ],
+        "used": [
+          "Web frontend",
+          "Windows"
+        ]
+      },
+      {
+        "name": "Qiskit",
+        "imgpath": "icons/qiskit.svg",
+        "proficiency": 2,
+        "note": "Quantum edge detection, and a quantum classifier",
+        "parts": [
+          "Circuits",
+          "Gates",
+          "Simulators",
+          "Measurement",
+          "Real hardware",
+          "Algorithms"
+        ],
+        "used": [
+          "Circuits",
+          "Gates",
+          "Simulators",
+          "Measurement",
+          "Algorithms"
+        ]
+      },
+      {
+        "name": "Swagger",
+        "imgpath": "icons/swagger.svg",
+        "proficiency": 2,
+        "parts": [
+          "OpenAPI specs",
+          "Swagger UI",
+          "Generated docs",
+          "Schemas",
+          "Try it out",
+          "Codegen"
+        ],
+        "used": [
+          "OpenAPI specs",
+          "Swagger UI",
+          "Generated docs",
+          "Schemas"
+        ]
+      },
+      {
+        "name": "Nodemon",
+        "imgpath": "icons/nodemon.svg",
+        "proficiency": 1,
+        "parts": [
+          "Auto-restart",
+          "Watch paths",
+          "Config",
+          "Ignore rules",
+          "Scripts"
+        ],
+        "used": [
+          "Auto-restart",
+          "Scripts"
+        ]
+      },
+      {
+        "name": "Zod",
+        "imgpath": "icons/zod.svg",
+        "proficiency": 1,
+        "parts": [
+          "Schemas",
+          "Parsing",
+          "Type inference",
+          "Refinements",
+          "Transforms",
+          "Form validation"
+        ],
+        "used": [
+          "Schemas",
+          "Parsing",
+          "Type inference",
+          "Transforms",
+          "Form validation"
+        ]
+      },
+      {
+        "name": "FFmpeg",
+        "imgpath": "icons/ffmpeg.svg",
+        "proficiency": 1,
+        "parts": [
+          "Converting formats",
+          "Cutting clips",
+          "Extracting audio",
+          "Frames to images",
+          "Filters",
+          "Encoding settings"
+        ],
+        "used": [
+          "Converting formats",
+          "Cutting clips",
+          "Extracting audio",
+          "Frames to images",
+          "Filters",
+          "Encoding settings"
+        ]
+      },
+      {
+        "name": "Dynamics 365",
+        "imgpath": "icons/dynamics365.svg",
+        "proficiency": 3,
+        "parts": [
+          "Sales",
+          "Customer Service",
+          "Plugins",
+          "Workflows",
+          "Forms and views",
+          "Integrations"
+        ],
+        "used": [
+          "Sales",
+          "Customer Service",
+          "Workflows"
+        ]
+      },
+      {
+        "name": "CUDA",
+        "imgpath": "icons/cuda.svg",
+        "proficiency": 1,
+        "parts": [
+          "Kernels",
+          "Threads and blocks",
+          "Memory transfers",
+          "Shared memory",
+          "Streams",
+          "cuDNN"
+        ],
+        "used": [
+          "Kernels",
+          "Threads and blocks",
+          "Memory transfers",
+          "Shared memory"
+        ]
+      },
+      {
+        "name": "Canva",
+        "imgpath": "icons/canva.svg",
+        "proficiency": 1,
+        "parts": [
+          "Designs",
+          "Templates",
+          "Brand kits",
+          "Presentations",
+          "Social posts",
+          "Exporting"
+        ],
+        "used": [
+          "Designs",
+          "Templates",
+          "Presentations"
+        ]
+      },
+      {
+        "name": "Figma",
+        "imgpath": "icons/figma.svg",
+        "proficiency": 1,
+        "parts": [
+          "Frames",
+          "Auto layout",
+          "Components",
+          "Prototyping",
+          "Styles",
+          "Dev mode"
+        ],
+        "used": [
+          "Frames",
+          "Auto layout",
+          "Components",
+          "Prototyping"
+        ]
+      },
+      {
+        "name": "Hyprland",
+        "imgpath": "icons/Hyprland.svg",
+        "proficiency": 2,
+        "parts": [
+          "Config",
+          "Keybinds",
+          "Window rules",
+          "Workspaces",
+          "Animations",
+          "Plugins"
+        ],
+        "used": [
+          "Config",
+          "Keybinds",
+          "Window rules",
+          "Workspaces",
+          "Animations",
+          "Plugins"
+        ]
+      },
+      {
+        "name": "Quickshell",
+        "imgpath": "icons/Quickshell.svg",
+        "proficiency": 2,
+        "parts": [
+          "QML",
+          "Bars and panels",
+          "Widgets",
+          "Services",
+          "IPC"
+        ],
+        "used": [
+          "QML",
+          "Bars and panels",
+          "Widgets",
+          "Services",
+          "IPC"
+        ]
+      },
+      {
+        "name": "Arduino",
+        "imgpath": "icons/Arduino.svg",
+        "proficiency": 1,
+        "parts": [
+          "Sketches",
+          "Pins",
+          "Sensors",
+          "Serial",
+          "Libraries",
+          "PWM"
+        ],
+        "used": [
+          "Pins",
+          "Sensors",
+          "Serial"
+        ]
+      },
+      {
+        "name": "Arch Linux",
+        "imgpath": "icons/Arch Linux.svg",
+        "proficiency": 2,
+        "parts": [
+          "Installing",
+          "pacman",
+          "AUR",
+          "systemd",
+          "Dotfiles",
+          "Drivers"
+        ],
+        "used": [
+          "Installing",
+          "pacman",
+          "AUR",
+          "systemd",
+          "Dotfiles"
+        ]
+      },
+      {
+        "name": "Premiere",
+        "imgpath": "icons/premiere.svg",
+        "proficiency": 1,
+        "parts": [
+          "Cutting",
+          "Timeline",
+          "Transitions",
+          "Colour",
+          "Audio",
+          "Titles",
+          "Exporting"
+        ],
+        "used": [
+          "Cutting",
+          "Timeline",
+          "Transitions"
+        ]
+      },
+      {
+        "name": "Overleaf",
+        "imgpath": "icons/overleaf.svg",
+        "proficiency": 1,
+        "parts": [
+          "Projects",
+          "Compiling",
+          "Collaboration",
+          "Templates",
+          "Track changes",
+          "Git sync"
+        ],
+        "used": [
+          "Projects",
+          "Compiling",
+          "Collaboration",
+          "Templates"
+        ]
+      },
+      {
+        "name": "Obsidian",
+        "imgpath": "icons/obsidian.svg",
+        "proficiency": 1,
+        "parts": [
+          "Notes and links",
+          "Graph view",
+          "Plugins",
+          "Templates",
+          "Canvas",
+          "Sync"
+        ],
+        "used": [
+          "Notes and links",
+          "Graph view",
+          "Plugins",
+          "Templates",
+          "Canvas",
+          "Sync"
+        ]
+      },
+      {
+        "name": "Discord.js",
+        "imgpath": "icons/discordjs.svg",
+        "proficiency": 1,
+        "parts": [
+          "Bots",
+          "Slash commands",
+          "Events",
+          "Embeds",
+          "Buttons and menus",
+          "Voice"
+        ],
+        "used": [
+          "Bots"
+        ]
+      },
+      {
+        "name": "Apache Kafka",
+        "imgpath": "icons/kafka.svg",
+        "proficiency": 2,
+        "note": "Streams the live prices in CoinScope",
+        "parts": [
+          "Topics",
+          "Producers",
+          "Consumers",
+          "Partitions",
+          "Consumer groups",
+          "ZooKeeper",
+          "Retention"
+        ],
+        "used": [
+          "Topics",
+          "Producers",
+          "Consumers",
+          "Consumer groups"
+        ]
+      }
+    ]
   }
 ]
